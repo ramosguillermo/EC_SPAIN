@@ -100,6 +100,23 @@ for n, i in enumerate(ids, 1):
     time.sleep(0.6)
 MAPA_F.write_text(json.dumps(mapa, ensure_ascii=False, indent=1), encoding="utf-8")
 con = [i for i in ids if mapa.get(i, {}).get("nct")]
+# Recupera los JSON que falten (p. ej. en GitHub Actions, donde raw_ctgov empieza vacío aunque mapa_nct.json ya exista)
+faltan = [i for i in con if not (OUT / f"{mapa[i]['nct']}.json").exists()]
+if faltan:
+    print(f"Descargando {len(faltan)} fichas de ClinicalTrials.gov que faltan en local...")
+for k, i in enumerate(faltan, 1):
+    nct = mapa[i]["nct"]
+    for intento in range(3):
+        try:
+            st = por_nct(nct); break
+        except (urllib.error.URLError, TimeoutError) as e:
+            st = None; time.sleep(3 * (intento + 1))
+    if st:
+        guardar(st)
+    else:
+        print(f"  {nct} ({i}): no se pudo descargar; se omite en esta ejecución")
+    time.sleep(0.3)
+con = [i for i in con if (OUT / f"{mapa[i]['nct']}.json").exists()]
 print(f"\nCruzados con ClinicalTrials.gov: {len(con)} de {len(ids)} (nuevos en esta ejecución: {nuevos})")
 
 # Centros en España según ClinicalTrials.gov, para contrastar con el REec
