@@ -9,19 +9,11 @@
    ]
   },
   {
-   "canonico": "Enliven",
+   "canonico": "K36",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Enliven Therapeutics Inc."
-   ]
-  },
-  {
-   "canonico": "Pfizer",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Pfizer Inc."
+    "K36 Therapeutics Inc."
    ]
   },
   {
@@ -34,83 +26,11 @@
    ]
   },
   {
-   "canonico": "Novartis",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Novartis Pharma AG"
-   ]
-  },
-  {
    "canonico": "HZRM Haemophilie-Zentrum Rhein Main",
    "tipo": "academico",
    "origen": "auto",
    "variantes": [
     "HZRM Haemophilie-Zentrum Rhein Main GmbH"
-   ]
-  },
-  {
-   "canonico": "Institut De Recherches Internationales Servier IRIS",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Institut De Recherches Internationales Servier IRIS"
-   ]
-  },
-  {
-   "canonico": "Ryvu",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Ryvu Therapeutics S.A."
-   ]
-  },
-  {
-   "canonico": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)"
-   ]
-  },
-  {
-   "canonico": "Grifols",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Grifols Therapeutics LLC"
-   ]
-  },
-  {
-   "canonico": "University Of Cologne",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "University Of Cologne"
-   ]
-  },
-  {
-   "canonico": "HOVON",
-   "tipo": "cooperativo",
-   "origen": "regla",
-   "variantes": [
-    "Hemato-Oncologie voor Volwassenen Nederland (Hovon) Stichting"
-   ]
-  },
-  {
-   "canonico": "Institut Gustave Roussy",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Institut Gustave Roussy"
-   ]
-  },
-  {
-   "canonico": "ITM Solucin",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "ITM Solucin GmbH"
    ]
   },
   {
@@ -130,27 +50,59 @@
    ]
   },
   {
-   "canonico": "Sumitomo Pharma America",
+   "canonico": "Ryvu",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Sumitomo Pharma America Inc."
+    "Ryvu Therapeutics S.A."
    ]
   },
   {
-   "canonico": "K36",
+   "canonico": "Enliven",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "K36 Therapeutics Inc."
+    "Enliven Therapeutics Inc."
    ]
   },
   {
-   "canonico": "Stelexis Biosciences",
+   "canonico": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)"
+   ]
+  },
+  {
+   "canonico": "Kartos",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Stelexis Biosciences Inc."
+    "Kartos Therapeutics Inc."
+   ]
+  },
+  {
+   "canonico": "Novartis",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Novartis Pharma AG"
+   ]
+  },
+  {
+   "canonico": "Pfizer",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Pfizer Inc."
+   ]
+  },
+  {
+   "canonico": "HOVON",
+   "tipo": "cooperativo",
+   "origen": "regla",
+   "variantes": [
+    "Hemato-Oncologie voor Volwassenen Nederland (Hovon) Stichting"
    ]
   },
   {
@@ -163,6 +115,14 @@
    ]
   },
   {
+   "canonico": "ITM Solucin",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "ITM Solucin GmbH"
+   ]
+  },
+  {
    "canonico": "European Myeloma Network",
    "tipo": "cooperativo",
    "origen": "regla",
@@ -171,11 +131,51 @@
    ]
   },
   {
-   "canonico": "Kartos",
+   "canonico": "Institut Gustave Roussy",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Institut Gustave Roussy"
+   ]
+  },
+  {
+   "canonico": "Grifols",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Kartos Therapeutics Inc."
+    "Grifols Therapeutics LLC"
+   ]
+  },
+  {
+   "canonico": "Stelexis Biosciences",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Stelexis Biosciences Inc."
+   ]
+  },
+  {
+   "canonico": "University Of Cologne",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "University Of Cologne"
+   ]
+  },
+  {
+   "canonico": "Institut De Recherches Internationales Servier IRIS",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Institut De Recherches Internationales Servier IRIS"
+   ]
+  },
+  {
+   "canonico": "Sumitomo Pharma America",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Sumitomo Pharma America Inc."
    ]
   },
   {
@@ -187,13 +187,45 @@
    ]
   },
   {
-   "canonico": "AstraZeneca",
+   "canonico": "Bristol-Myers Squibb (incl. Celgene)",
    "tipo": "industria",
    "origen": "regla",
    "variantes": [
-    "AstraZeneca AB",
-    "Astrazeneca AB",
-    "Astrazeneca Farmaceutica Spain S.A."
+    "Bristol Myers Squibb International Corporation",
+    "Bristol-Myers Squibb Services Unlimited Company",
+    "Celgene Corp."
+   ]
+  },
+  {
+   "canonico": "Galapagos",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Galapagos NV"
+   ]
+  },
+  {
+   "canonico": "Catapult Therapeutics B V",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Catapult Therapeutics B.V."
+   ]
+  },
+  {
+   "canonico": "Fundacio De Recerca Clinic Barcelona-Institut D'Investigacions Biomediques August Pi I Sunyer",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Fundacio De Recerca Clinic Barcelona-Institut D¿Investigacions Biomediques August Pi I Sunyer"
+   ]
+  },
+  {
+   "canonico": "Hutchmed",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Hutchmed Ltd."
    ]
   },
   {
@@ -202,22 +234,6 @@
    "origen": "auto",
    "variantes": [
     "Taiho Oncology Inc."
-   ]
-  },
-  {
-   "canonico": "Novo Nordisk",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Novo Nordisk A/S"
-   ]
-  },
-  {
-   "canonico": "Argenx",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Argenx"
    ]
   },
   {
@@ -237,77 +253,19 @@
    ]
   },
   {
-   "canonico": "Galapagos",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Galapagos NV"
-   ]
-  },
-  {
-   "canonico": "Deciphera",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Deciphera Pharmaceuticals Inc."
-   ]
-  },
-  {
-   "canonico": "GlaxoSmithKline",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Glaxosmithkline Research & Development Limited"
-   ]
-  },
-  {
-   "canonico": "Fundacio De Recerca Clinic Barcelona-Institut D'Investigacions Biomediques August Pi I Sunyer",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Fundacio De Recerca Clinic Barcelona-Institut D¿Investigacions Biomediques August Pi I Sunyer"
-   ]
-  },
-  {
-   "canonico": "Catapult Therapeutics B V",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Catapult Therapeutics B.V."
-   ]
-  },
-  {
-   "canonico": "Bristol-Myers Squibb (incl. Celgene)",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Bristol Myers Squibb International Corporation",
-    "Bristol-Myers Squibb Services Unlimited Company",
-    "Celgene Corp."
-   ]
-  },
-  {
-   "canonico": "Hutchmed",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Hutchmed Ltd."
-   ]
-  },
-  {
-   "canonico": "Sanofi",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Sanofi-Aventis Recherche & Developpement"
-   ]
-  },
-  {
    "canonico": "Fundacion Para La Investigacion Biomedica Del Hospital Universitario La Paz",
    "tipo": "academico",
    "origen": "auto",
    "variantes": [
     "Fundacion Para La Investigacion Biomedica Del Hospital Universitario La Paz"
+   ]
+  },
+  {
+   "canonico": "Novo Nordisk",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Novo Nordisk A/S"
    ]
   },
   {
@@ -319,43 +277,45 @@
    ]
   },
   {
-   "canonico": "Kura",
+   "canonico": "Argenx",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Kura Oncology Inc."
+    "Argenx"
    ]
   },
   {
-   "canonico": "C4",
+   "canonico": "Sanofi",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Sanofi-Aventis Recherche & Developpement"
+   ]
+  },
+  {
+   "canonico": "AstraZeneca",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "AstraZeneca AB",
+    "Astrazeneca AB",
+    "Astrazeneca Farmaceutica Spain S.A."
+   ]
+  },
+  {
+   "canonico": "GlaxoSmithKline",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Glaxosmithkline Research & Development Limited"
+   ]
+  },
+  {
+   "canonico": "Deciphera",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "C4 Therapeutics Inc."
-   ]
-  },
-  {
-   "canonico": "Oryzon Genomics",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Oryzon Genomics S.A."
-   ]
-  },
-  {
-   "canonico": "Fundacion Para La Investigacion Y La Innovacion Biosanitaria Del Principado De Asturias",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Fundacion Para La Investigacion Y La Innovacion Biosanitaria Del Principado De Asturias"
-   ]
-  },
-  {
-   "canonico": "Klinikum der Universitaet Muenchen AoR",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Klinikum der Universitaet Muenchen AöR"
+    "Deciphera Pharmaceuticals Inc."
    ]
   },
   {
@@ -365,46 +325,6 @@
    "variantes": [
     "BeOne Medicines AG",
     "BeOne Medicines I GmbH"
-   ]
-  },
-  {
-   "canonico": "Cellcentric",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Cellcentric Limited"
-   ]
-  },
-  {
-   "canonico": "Merck Sharp & Dohme (MSD)",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Merck Sharp & Dohme LLC"
-   ]
-  },
-  {
-   "canonico": "Grupo Cooperativo De Estudio Y Tratamiento De Las Leucemias Agudas Y Mielodisplasias",
-   "tipo": "cooperativo",
-   "origen": "auto",
-   "variantes": [
-    "Grupo Cooperativo De Estudio Y Tratamiento De Las Leucemias Agudas Y Mielodisplasias"
-   ]
-  },
-  {
-   "canonico": "Nuvig",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Nuvig Therapeutics Inc."
-   ]
-  },
-  {
-   "canonico": "Innocare",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Innocare Pharma Inc."
    ]
   },
   {
@@ -418,53 +338,107 @@
    ]
   },
   {
-   "canonico": "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S r l",
+   "canonico": "Fundacion Para La Investigacion Y La Innovacion Biosanitaria Del Principado De Asturias",
    "tipo": "academico",
    "origen": "auto",
    "variantes": [
-    "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S.r.l."
+    "Fundacion Para La Investigacion Y La Innovacion Biosanitaria Del Principado De Asturias"
    ]
   },
   {
-   "canonico": "Curis",
+   "canonico": "Nuvig",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Curis Inc."
+    "Nuvig Therapeutics Inc."
    ]
   },
   {
-   "canonico": "GETH-TC",
-   "tipo": "cooperativo",
-   "origen": "regla",
-   "variantes": [
-    "Grupo Espanol De Trasplante Hematopoyetico Y Terapia Celular"
-   ]
-  },
-  {
-   "canonico": "Grupo Espanol De Enfermedades Mieloproliferativas Cronicas Ph",
-   "tipo": "cooperativo",
+   "canonico": "Klinikum der Universitaet Muenchen AoR",
+   "tipo": "academico",
    "origen": "auto",
    "variantes": [
-    "Grupo Espanol De Enfermedades Mieloproliferativas Cronicas Ph"
+    "Klinikum der Universitaet Muenchen AöR"
    ]
   },
   {
-   "canonico": "PETHEMA",
-   "tipo": "cooperativo",
-   "origen": "regla",
-   "variantes": [
-    "Fundacion PETHEMA",
-    "Fundacion Pethema",
-    "Pethema Fundacion"
-   ]
-  },
-  {
-   "canonico": "GWT-Tud",
+   "canonico": "Kura",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "GWT-Tud GmbH"
+    "Kura Oncology Inc."
+   ]
+  },
+  {
+   "canonico": "Oryzon Genomics",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Oryzon Genomics S.A."
+   ]
+  },
+  {
+   "canonico": "C4",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "C4 Therapeutics Inc."
+   ]
+  },
+  {
+   "canonico": "Grupo Cooperativo De Estudio Y Tratamiento De Las Leucemias Agudas Y Mielodisplasias",
+   "tipo": "cooperativo",
+   "origen": "auto",
+   "variantes": [
+    "Grupo Cooperativo De Estudio Y Tratamiento De Las Leucemias Agudas Y Mielodisplasias"
+   ]
+  },
+  {
+   "canonico": "Cellcentric",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Cellcentric Limited"
+   ]
+  },
+  {
+   "canonico": "Innocare",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Innocare Pharma Inc."
+   ]
+  },
+  {
+   "canonico": "Merck Sharp & Dohme (MSD)",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Merck Sharp & Dohme LLC"
+   ]
+  },
+  {
+   "canonico": "Terns",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Terns Inc."
+   ]
+  },
+  {
+   "canonico": "Apellis",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Apellis Pharmaceuticals Inc."
+   ]
+  },
+  {
+   "canonico": "Iksuda",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Iksuda Therapeutics Limited"
    ]
   },
   {
@@ -476,11 +450,11 @@
    ]
   },
   {
-   "canonico": "Idp Discovery",
-   "tipo": "industria",
-   "origen": "auto",
+   "canonico": "GETH-TC",
+   "tipo": "cooperativo",
+   "origen": "regla",
    "variantes": [
-    "Idp Discovery Pharma S.L."
+    "Grupo Espanol De Trasplante Hematopoyetico Y Terapia Celular"
    ]
   },
   {
@@ -489,6 +463,22 @@
    "origen": "auto",
    "variantes": [
     "Universita Degli Studi Di Milano Bicocca"
+   ]
+  },
+  {
+   "canonico": "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S r l",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Istituto Romagnolo Per Lo Studio Dei Tumori Dino Amadori IRST S.r.l."
+   ]
+  },
+  {
+   "canonico": "GWT-Tud",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "GWT-Tud GmbH"
    ]
   },
   {
@@ -508,19 +498,37 @@
    ]
   },
   {
-   "canonico": "Apellis",
-   "tipo": "industria",
-   "origen": "auto",
+   "canonico": "PETHEMA",
+   "tipo": "cooperativo",
+   "origen": "regla",
    "variantes": [
-    "Apellis Pharmaceuticals Inc."
+    "Fundacion PETHEMA",
+    "Fundacion Pethema",
+    "Pethema Fundacion"
    ]
   },
   {
-   "canonico": "Terns",
+   "canonico": "Idp Discovery",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Terns Inc."
+    "Idp Discovery Pharma S.L."
+   ]
+  },
+  {
+   "canonico": "Curis",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Curis Inc."
+   ]
+  },
+  {
+   "canonico": "Grupo Espanol De Enfermedades Mieloproliferativas Cronicas Ph",
+   "tipo": "cooperativo",
+   "origen": "auto",
+   "variantes": [
+    "Grupo Espanol De Enfermedades Mieloproliferativas Cronicas Ph"
    ]
   },
   {
@@ -532,11 +540,27 @@
    ]
   },
   {
-   "canonico": "Iksuda",
+   "canonico": "Schrodinger",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Iksuda Therapeutics Limited"
+    "Schrodinger Inc."
+   ]
+  },
+  {
+   "canonico": "Telios",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Telios Pharma Inc."
+   ]
+  },
+  {
+   "canonico": "Acrotech",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Acrotech Biopharma Inc."
    ]
   },
   {
@@ -549,19 +573,11 @@
    ]
   },
   {
-   "canonico": "Acrotech",
+   "canonico": "Syros",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Acrotech Biopharma Inc."
-   ]
-  },
-  {
-   "canonico": "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)",
-   "tipo": "cooperativo",
-   "origen": "auto",
-   "variantes": [
-    "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)"
+    "Syros Pharmaceuticals Inc."
    ]
   },
   {
@@ -581,35 +597,11 @@
    ]
   },
   {
-   "canonico": "Syros",
-   "tipo": "industria",
+   "canonico": "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)",
+   "tipo": "cooperativo",
    "origen": "auto",
    "variantes": [
-    "Syros Pharmaceuticals Inc."
-   ]
-  },
-  {
-   "canonico": "Telios",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Telios Pharma Inc."
-   ]
-  },
-  {
-   "canonico": "Electra",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Electra Therapeutics Inc."
-   ]
-  },
-  {
-   "canonico": "Schrodinger",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Schrodinger Inc."
+    "Grupo Espanol De Leucemia Mieloide Cronica (GELMC)"
    ]
   },
   {
@@ -621,51 +613,11 @@
    ]
   },
   {
-   "canonico": "Aptose Biosciences",
+   "canonico": "Electra",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Aptose Biosciences Inc."
-   ]
-  },
-  {
-   "canonico": "Syndax",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Syndax Pharmaceuticals Inc."
-   ]
-  },
-  {
-   "canonico": "Amgen",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Amgen Inc."
-   ]
-  },
-  {
-   "canonico": "Clinica Universidad De Navarra",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Clinica Universidad De Navarra"
-   ]
-  },
-  {
-   "canonico": "Symbio",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Symbio Pharmaceuticals Ltd."
-   ]
-  },
-  {
-   "canonico": "Qurient",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Qurient Co. Ltd."
+    "Electra Therapeutics Inc."
    ]
   },
   {
@@ -677,27 +629,51 @@
    ]
   },
   {
-   "canonico": "Prinses Maxima Centrum voor Kinderoncologie B V",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Prinses Maxima Centrum voor Kinderoncologie B.V."
-   ]
-  },
-  {
-   "canonico": "Incyte Biosciences International S a r l",
+   "canonico": "Aptose Biosciences",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Incyte Biosciences International S.a.r.l."
+    "Aptose Biosciences Inc."
    ]
   },
   {
-   "canonico": "Fundacion De Investigacion Biomedica De Salamanca",
+   "canonico": "Qurient",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Qurient Co. Ltd."
+   ]
+  },
+  {
+   "canonico": "Symbio",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Symbio Pharmaceuticals Ltd."
+   ]
+  },
+  {
+   "canonico": "Syndax",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Syndax Pharmaceuticals Inc."
+   ]
+  },
+  {
+   "canonico": "Clinica Universidad De Navarra",
    "tipo": "academico",
    "origen": "auto",
    "variantes": [
-    "Fundacion De Investigacion Biomedica De Salamanca"
+    "Clinica Universidad De Navarra"
+   ]
+  },
+  {
+   "canonico": "Amgen",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Amgen Inc."
    ]
   },
   {
@@ -709,14 +685,6 @@
    ]
   },
   {
-   "canonico": "Blueprint",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Blueprint Medicines Corp."
-   ]
-  },
-  {
    "canonico": "Epizyme",
    "tipo": "industria",
    "origen": "auto",
@@ -725,11 +693,19 @@
    ]
   },
   {
-   "canonico": "Prelude",
+   "canonico": "Incyte Biosciences International S a r l",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Prelude Therapeutics Inc."
+    "Incyte Biosciences International S.a.r.l."
+   ]
+  },
+  {
+   "canonico": "Blueprint",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Blueprint Medicines Corp."
    ]
   },
   {
@@ -741,6 +717,22 @@
    ]
   },
   {
+   "canonico": "Fundacion De Investigacion Biomedica De Salamanca",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Fundacion De Investigacion Biomedica De Salamanca"
+   ]
+  },
+  {
+   "canonico": "Prinses Maxima Centrum voor Kinderoncologie B V",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Prinses Maxima Centrum voor Kinderoncologie B.V."
+   ]
+  },
+  {
    "canonico": "Quetzal",
    "tipo": "industria",
    "origen": "auto",
@@ -749,75 +741,19 @@
    ]
   },
   {
-   "canonico": "Affimed",
+   "canonico": "Ipsen",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Affimed GmbH"
+    "Ipsen Pharma"
    ]
   },
   {
-   "canonico": "OSE Immunotherapeutics",
+   "canonico": "Prelude",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "OSE Immunotherapeutics"
-   ]
-  },
-  {
-   "canonico": "Instituto De Investigacion Marques De Valdecilla",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Instituto De Investigacion Marques De Valdecilla"
-   ]
-  },
-  {
-   "canonico": "GELTAMO",
-   "tipo": "cooperativo",
-   "origen": "regla",
-   "variantes": [
-    "Fundacion Geltamo"
-   ]
-  },
-  {
-   "canonico": "Immunome",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Immunome Inc."
-   ]
-  },
-  {
-   "canonico": "Leukos Biotech",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Leukos Biotech S.L."
-   ]
-  },
-  {
-   "canonico": "Igi",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "IGI Therapeutics S.A."
-   ]
-  },
-  {
-   "canonico": "Medical University Of Gdansk",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Medical University Of Gdansk"
-   ]
-  },
-  {
-   "canonico": "Ajax",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Ajax Therapeutics Inc."
+    "Prelude Therapeutics Inc."
    ]
   },
   {
@@ -829,19 +765,83 @@
    ]
   },
   {
+   "canonico": "Leukos Biotech",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Leukos Biotech S.L."
+   ]
+  },
+  {
+   "canonico": "Affimed",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Affimed GmbH"
+   ]
+  },
+  {
+   "canonico": "Medical University Of Gdansk",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Medical University Of Gdansk"
+   ]
+  },
+  {
+   "canonico": "Igi",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "IGI Therapeutics S.A."
+   ]
+  },
+  {
+   "canonico": "OSE Immunotherapeutics",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "OSE Immunotherapeutics"
+   ]
+  },
+  {
+   "canonico": "GELTAMO",
+   "tipo": "cooperativo",
+   "origen": "regla",
+   "variantes": [
+    "Fundacion Geltamo"
+   ]
+  },
+  {
+   "canonico": "Ajax",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Ajax Therapeutics Inc."
+   ]
+  },
+  {
+   "canonico": "Immunome",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Immunome Inc."
+   ]
+  },
+  {
+   "canonico": "Instituto De Investigacion Marques De Valdecilla",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Instituto De Investigacion Marques De Valdecilla"
+   ]
+  },
+  {
    "canonico": "Cogent Biosciences",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
     "Cogent Biosciences Inc."
-   ]
-  },
-  {
-   "canonico": "Geron",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Geron Corp."
    ]
   },
   {
@@ -861,27 +861,11 @@
    ]
   },
   {
-   "canonico": "Climb Bio",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Climb Bio Inc."
-   ]
-  },
-  {
    "canonico": "Fundacio Sant Joan De Deu",
    "tipo": "academico",
    "origen": "auto",
    "variantes": [
     "Fundacio Sant Joan De Deu"
-   ]
-  },
-  {
-   "canonico": "St Anna Childrens Cancer Research Institute",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "St. Anna Childrens Cancer Research Institute GmbH"
    ]
   },
   {
@@ -893,19 +877,19 @@
    ]
   },
   {
-   "canonico": "European Organisation For Research And Treatment Of Cancer",
-   "tipo": "industria",
+   "canonico": "St Anna Childrens Cancer Research Institute",
+   "tipo": "academico",
    "origen": "auto",
    "variantes": [
-    "European Organisation For Research And Treatment Of Cancer"
+    "St. Anna Childrens Cancer Research Institute GmbH"
    ]
   },
   {
-   "canonico": "Karyopharm",
+   "canonico": "Climb Bio",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
-    "Karyopharm Therapeutics Inc."
+    "Climb Bio Inc."
    ]
   },
   {
@@ -917,11 +901,27 @@
    ]
   },
   {
+   "canonico": "European Organisation For Research And Treatment Of Cancer",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "European Organisation For Research And Treatment Of Cancer"
+   ]
+  },
+  {
    "canonico": "Alexion",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
     "Alexion Pharmaceuticals Inc."
+   ]
+  },
+  {
+   "canonico": "Karyopharm",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Karyopharm Therapeutics Inc."
    ]
   },
   {
@@ -941,19 +941,19 @@
    ]
   },
   {
-   "canonico": "Italfarmaco S p A",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Italfarmaco S.p.A."
-   ]
-  },
-  {
    "canonico": "Association International Extranodal Lymphoma Study",
    "tipo": "cooperativo",
    "origen": "auto",
    "variantes": [
     "Association International Extranodal Lymphoma Study Group"
+   ]
+  },
+  {
+   "canonico": "Italfarmaco S p A",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Italfarmaco S.p.A."
    ]
   },
   {
@@ -973,27 +973,11 @@
    ]
   },
   {
-   "canonico": "Fundacio Institut De Recerca De L'Hospital De La Santa Creu I Sant Pau",
-   "tipo": "academico",
-   "origen": "auto",
-   "variantes": [
-    "Fundacio Institut De Recerca De L'Hospital De La Santa Creu I Sant Pau"
-   ]
-  },
-  {
    "canonico": "Rocket",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
     "Rocket Pharmaceuticals Inc."
-   ]
-  },
-  {
-   "canonico": "Florentine Cullinan",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Florentine Cullinan Corp."
    ]
   },
   {
@@ -1005,27 +989,27 @@
    ]
   },
   {
+   "canonico": "Florentine Cullinan",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Florentine Cullinan Corp."
+   ]
+  },
+  {
+   "canonico": "Fundacio Institut De Recerca De L'Hospital De La Santa Creu I Sant Pau",
+   "tipo": "academico",
+   "origen": "auto",
+   "variantes": [
+    "Fundacio Institut De Recerca De L'Hospital De La Santa Creu I Sant Pau"
+   ]
+  },
+  {
    "canonico": "Servier Affaires Medicales",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
     "Servier Affaires Medicales"
-   ]
-  },
-  {
-   "canonico": "Philogen S p A",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Philogen S.p.A."
-   ]
-  },
-  {
-   "canonico": "Sobi",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Sobi Inc."
    ]
   },
   {
@@ -1037,27 +1021,27 @@
    ]
   },
   {
+   "canonico": "Sobi",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Sobi Inc."
+   ]
+  },
+  {
+   "canonico": "Philogen S p A",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Philogen S.p.A."
+   ]
+  },
+  {
    "canonico": "Bioline Rx",
    "tipo": "industria",
    "origen": "auto",
    "variantes": [
     "Bioline Rx Ltd."
-   ]
-  },
-  {
-   "canonico": "Grupo Espanol De Leucemia Linfocitica Cronica",
-   "tipo": "cooperativo",
-   "origen": "auto",
-   "variantes": [
-    "Grupo Espanol De Leucemia Linfocitica Cronica"
-   ]
-  },
-  {
-   "canonico": "Lysarc",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Lysarc"
    ]
   },
   {
@@ -1077,6 +1061,30 @@
    ]
   },
   {
+   "canonico": "Grupo Espanol De Leucemia Linfocitica Cronica",
+   "tipo": "cooperativo",
+   "origen": "auto",
+   "variantes": [
+    "Grupo Espanol De Leucemia Linfocitica Cronica"
+   ]
+  },
+  {
+   "canonico": "Lysarc",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "Lysarc"
+   ]
+  },
+  {
+   "canonico": "BioInvent",
+   "tipo": "industria",
+   "origen": "auto",
+   "variantes": [
+    "BioInvent International AB"
+   ]
+  },
+  {
    "canonico": "Fundacio De Recerca Clinic Barcelona-Institut D'investigacions Biomediques August Pi I Sunyer",
    "tipo": "academico",
    "origen": "auto",
@@ -1090,14 +1098,6 @@
    "origen": "auto",
    "variantes": [
     "Miltenyi Biomedicine GmbH"
-   ]
-  },
-  {
-   "canonico": "BioInvent",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "BioInvent International AB"
    ]
   },
   {
@@ -1156,98 +1156,16 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Maria Raquel de Paz Arias",
+   "canonico": "Laura Rosiñol Dachs",
    "variantes": [
-    "Maria Raquel de Paz Arias",
-    "Raquel De Paz",
-    "Raquel De Paz Arias",
-    "Raquel de Paz",
-    "Raquel de Paz Arias"
+    "Laura Rosinol",
+    "Laura Rosinol Dachs",
+    "Laura Rosiñol",
+    "Laura Rosiñol Dachs",
+    "Laura Rosiñol Dacsh"
    ],
    "hospitales": [
-    "hospital-universitario-la-paz-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Olga Benítez Hidalgo",
-   "variantes": [
-    "Olga Benitez Hidalgo",
-    "Olga Benitez-Hidalgo",
-    "Olga Benítez",
-    "Olga Benítez Hidalgo"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona",
-    "vall-d-hebron-institut-de-recerca-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Victor Manuel Jiménez Yuste",
-   "variantes": [
-    "Victor Jimenez Yuste",
-    "Victor Jiménez",
-    "Victor Jíménez",
-    "Victor Manuel Jiménez Yuste",
-    "Víctor Jiménez Yuste"
-   ],
-   "hospitales": [
-    "hospital-universitario-la-paz-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Paula Rodríguez Otero",
-   "variantes": [
-    "Paula Rodriguez",
-    "Paula Rodriguez Otero",
-    "Paula Rodríguez",
-    "Paula Rodríguez Otero"
-   ],
-   "hospitales": [
-    "clinica-universidad-de-navarra-madrid",
-    "clinica-universidad-de-navarra-pamplona-iruna",
-    "university-clinic-of-navarra-madrid",
-    "university-clinic-of-navarra-pamplona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Albert Oriol Rocafiguera",
-   "variantes": [
-    "Albert Oriol",
-    "Albert Oriol Rocafiguera",
-    "Albert Oriol Rocafigueroa",
-    "Albert Oriol-Rocafiguera"
-   ],
-   "hospitales": [
-    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
-    "institut-catala-d-oncologia-badalona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Mercedes Gironella Mesa",
-   "variantes": [
-    "Mercedes Gironella",
-    "Mercedes Gironella Mesa"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Enrique María Ocio San Miguel",
-   "variantes": [
-    "Enrique Maria Ocio San Miguel",
-    "Enrique María Ocio San Miguel",
-    "Enrique Ocio",
-    "Enrique Ocio San Miguel"
-   ],
-   "hospitales": [
-    "hospital-universitario-marques-de-valdecilla-santander"
+    "hospital-clinic-de-barcelona-barcelona"
    ]
   },
   {
@@ -1269,68 +1187,18 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Alberto Álvarez Larrán",
+   "canonico": "Paula Rodríguez Otero",
    "variantes": [
-    "Alberto Alvarez Larran",
-    "Alberto Álvarez",
-    "Alberto Álvarez Larran",
-    "Alberto Álvarez Larrán"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Pérez González",
-   "variantes": [
-    "Ana Perez Gonzalez",
-    "Ana Pérez",
-    "Ana Pérez González"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Blanca Xicoy Cirici",
-   "variantes": [
-    "Blanca Xicoy",
-    "Blanca Xicoy Cirici",
-    "blanca Xicoy Cirici"
-   ],
-   "hospitales": [
-    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
-    "institut-catala-d-oncologia-badalona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Alfonso Piérola",
-   "variantes": [
-    "Ana ALFONSO",
-    "Ana Alfonso",
-    "Ana Alfonso Pierola",
-    "Ana Alfonso Piérola"
+    "Paula Rodriguez",
+    "Paula Rodriguez Otero",
+    "Paula Rodríguez",
+    "Paula Rodríguez Otero"
    ],
    "hospitales": [
     "clinica-universidad-de-navarra-madrid",
     "clinica-universidad-de-navarra-pamplona-iruna",
+    "university-clinic-of-navarra-madrid",
     "university-clinic-of-navarra-pamplona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Pau Montesinos Fernández",
-   "variantes": [
-    "Pau MONTESINOS FERNANDEZ",
-    "Pau Montesinos",
-    "Pau Montesinos Fernandez",
-    "Pau Montesinos Fernández"
-   ],
-   "hospitales": [
-    "hospital-universitario-y-politecnico-la-fe-valencia"
    ]
   },
   {
@@ -1350,6 +1218,20 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Albert Oriol Rocafiguera",
+   "variantes": [
+    "Albert Oriol",
+    "Albert Oriol Rocafiguera",
+    "Albert Oriol Rocafigueroa",
+    "Albert Oriol-Rocafiguera"
+   ],
+   "hospitales": [
+    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
+    "institut-catala-d-oncologia-badalona"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Valentín Cabañas Perianes",
    "variantes": [
     "Cabanas-Perianes Valentin",
@@ -1360,6 +1242,93 @@
    ],
    "hospitales": [
     "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Olga Benítez Hidalgo",
+   "variantes": [
+    "Olga Benitez Hidalgo",
+    "Olga Benitez-Hidalgo",
+    "Olga Benítez",
+    "Olga Benítez Hidalgo"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona",
+    "vall-d-hebron-institut-de-recerca-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "María Tasso Cereceda",
+   "variantes": [
+    "María Tasso",
+    "María Tasso Cereceda"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-de-alicante-alicante-alacant",
+    "hospital-general-universitario-dr-balmis-alicante"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Carolina Fuentes Socorro",
+   "variantes": [
+    "Carolina Fuentes",
+    "Carolina Fuentes Socorro"
+   ],
+   "hospitales": [
+    "hospital-universitario-y-politecnico-la-fe-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Agueda Molinos Quintana",
+   "variantes": [
+    "Agueda Molinos",
+    "Agueda Molinos Quintana",
+    "Águeda Molinos"
+   ],
+   "hospitales": [
+    "hospital-virgen-del-rocio-sevilla"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Miquel Granell Gorrochategui",
+   "variantes": [
+    "Miquel Granell",
+    "Miquel Granell Gorrochategui"
+   ],
+   "hospitales": [
+    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Adrián Alegre Amor",
+   "variantes": [
+    "Adrian Alegre",
+    "Adrian Alegre Amor",
+    "Adrián Alegre Amor"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-la-princesa-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Alfonso Piérola",
+   "variantes": [
+    "Ana ALFONSO",
+    "Ana Alfonso",
+    "Ana Alfonso Pierola",
+    "Ana Alfonso Piérola"
+   ],
+   "hospitales": [
+    "clinica-universidad-de-navarra-madrid",
+    "clinica-universidad-de-navarra-pamplona-iruna",
+    "university-clinic-of-navarra-pamplona"
    ]
   },
   {
@@ -1414,6 +1383,19 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Pau Montesinos Fernández",
+   "variantes": [
+    "Pau MONTESINOS FERNANDEZ",
+    "Pau Montesinos",
+    "Pau Montesinos Fernandez",
+    "Pau Montesinos Fernández"
+   ],
+   "hospitales": [
+    "hospital-universitario-y-politecnico-la-fe-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Adolfo de la Fuente Burguera",
    "variantes": [
     "Adolfo De La Fuente",
@@ -1430,6 +1412,20 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Maria Raquel de Paz Arias",
+   "variantes": [
+    "Maria Raquel de Paz Arias",
+    "Raquel De Paz",
+    "Raquel De Paz Arias",
+    "Raquel de Paz",
+    "Raquel de Paz Arias"
+   ],
+   "hospitales": [
+    "hospital-universitario-la-paz-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Lucas Moreno Martín Retortillo",
    "variantes": [
     "Lucas Moreno",
@@ -1442,29 +1438,11 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Adrián Mosquera Orgueira",
+   "canonico": "Adrián Segura Díaz",
    "variantes": [
-    "Adrian Mosquera",
-    "Adrian Mosquera Orgeira",
-    "Adrian Mosquera Orgueira",
-    "Adrián Mosquera",
-    "Adrián Mosquera Orgeira",
-    "Adrián Mosquera Orgueira"
-   ],
-   "hospitales": [
-    "complexo-hospitalario-universitario-de-santiago-santiago-de-compostela",
-    "universidade-de-santiago-de-compostela-santiago-de-compostela"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Alexia Teresa Suárez Cabrera",
-   "variantes": [
-    "Alexia Suarez Cabrera",
-    "Alexia Suárez",
-    "Alexia Suárez Cabrera",
-    "Alexia Teresa Suarez Cabrera",
-    "Alexia Teresa Suárez Cabrera"
+    "Adrian Segura Diaz",
+    "Adrián Segura",
+    "Adrián Segura Díaz"
    ],
    "hospitales": [
     "complejo-hospitalario-universitario-de-gran-canaria-dr-negrin-las-palm"
@@ -1472,59 +1450,24 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Pablo Javier Mozas Fernández",
+   "canonico": "María Pilar Giraldo Castellano",
    "variantes": [
-    "Pablo Javier Mozas Fernandez",
-    "Pablo Javier Mozas Fernández",
-    "Pablo Mozas",
-    "Pablo Mozas Fernández"
+    "María Pilar Giraldo Castellano",
+    "Pilar Giraldo",
+    "Pilar Giraldo Castellano"
    ],
    "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
+    "clinica-quiron-zaragoza-s-a-zaragoza",
+    "hospital-quironsalud-zaragoza-zaragoza"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Maria Teresa Olave Rubio",
+   "canonico": "María Laura Fox",
    "variantes": [
-    "Maria Teresa Olave Rubio",
-    "Teresa Olave",
-    "Teresa Olave Rubio"
-   ],
-   "hospitales": [
-    "hospital-clinico-universitario-lozano-blesa-zaragoza"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Maria Angeles Medina Perez",
-   "variantes": [
-    "Angeles Medina",
-    "Angeles Medina Perez",
-    "Maria Angeles Medina Perez",
-    "Ángeles Medina Pérez"
-   ],
-   "hospitales": [
-    "hospital-costa-del-sol-marbella"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Eva Gimeno Vazquez",
-   "variantes": [
-    "Eva Gimeno",
-    "Eva Gimeno Vazquez"
-   ],
-   "hospitales": [
-    "hospital-del-mar-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Francesc Bosch Albareda",
-   "variantes": [
-    "Francesc Bosch",
-    "Francesc Bosch Albareda"
+    "Laura Fox",
+    "Maria Laura Fox",
+    "María Laura Fox"
    ],
    "hospitales": [
     "hospital-universitari-vall-d-hebron-barcelona",
@@ -1533,106 +1476,47 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Ángel Ramírez Payer",
+   "canonico": "José Valentín García Gutiérrez",
    "variantes": [
-    "Angel Ramirez",
-    "Angel Ramirez Payer",
-    "Ángel Ramirez Payer",
-    "Ángel Ramírez Payer"
+    "Jose Garcia Gutierrez",
+    "Jose Valentin Garcia Gutierrez",
+    "José Valentín García",
+    "José Valentín García Gutierrez",
+    "José Valentín García Gutiérrez",
+    "Valentin Garcia Guiterrez",
+    "Valentin Garcia-Gutiérrez",
+    "Valentín García",
+    "Valentín García Gutierrez",
+    "Valentín García Gutiérrez",
+    "Valentín García-Gutierrez",
+    "Valentín García-Gutiérrez"
    ],
    "hospitales": [
-    "hospital-universitario-central-de-asturias-oviedo"
+    "hospital-ramon-y-cajal-madrid"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Javier Loscertales Pueyo",
+   "canonico": "Regina García Delgado",
    "variantes": [
-    "Javier Loscertales",
-    "Javier Loscertales Pueyo"
+    "Regina Garcia",
+    "Regina Garcia Delgado",
+    "Regina Garcia-Delgado",
+    "Regina García Delgado",
+    "Regina García-Delgado"
    ],
    "hospitales": [
-    "hospital-universitario-de-la-princesa-madrid"
+    "hospital-universitario-virgen-de-la-victoria-malaga"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Lucrecia Yáñez San Segundo",
+   "canonico": "Alberto Álvarez Larrán",
    "variantes": [
-    "Lucrecia Yanez",
-    "Lucrecia Yanez San Segundo",
-    "Lucrecia Yañez",
-    "Lucrecia Yañez San Segundo",
-    "Lucrecia Yáñez",
-    "Lucrecia Yáñez San Segundo"
-   ],
-   "hospitales": [
-    "hospital-universitario-marques-de-valdecilla-santander"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Eduardo Ríos Herranz",
-   "variantes": [
-    "Eduardo Rios",
-    "Eduardo Rios Herranz",
-    "Eduardo Ríos",
-    "Eduardo Ríos Herranz"
-   ],
-   "hospitales": [
-    "hospital-universitario-virgen-de-valme-sevilla"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Francisco Javier De La Serna Torroba",
-   "variantes": [
-    "Francisco Javier De La Serna Torroba",
-    "Javier De la Serna",
-    "Javier de La Serna",
-    "Javier de la Serna",
-    "Javier de la Serna Torroba"
-   ],
-   "hospitales": [
-    "hospital-universitario-12-de-octubre-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Carla Oliveira Ramos",
-   "variantes": [
-    "Ana Carla De Oliveira Ramos",
-    "Ana Carla Oliveira Ramos",
-    "Ana Carla de Oliveira Ramos",
-    "Ana Oliveira"
-   ],
-   "hospitales": [
-    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Raúl Pérez López",
-   "variantes": [
-    "Raul Perez Lopez",
-    "Raul Perez López",
-    "Raùl Perez Lopez",
-    "Raúl Perez",
-    "Raúl Pérez Lopez",
-    "Raúl Pérez López"
-   ],
-   "hospitales": [
-    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Jordi Esteve Reyner",
-   "variantes": [
-    "JORDI Esteve Reyner",
-    "Jordi Esteve",
-    "Jordi Esteve Reiner",
-    "Jordi Esteve Reyner"
+    "Alberto Alvarez Larran",
+    "Alberto Álvarez",
+    "Alberto Álvarez Larran",
+    "Alberto Álvarez Larrán"
    ],
    "hospitales": [
     "hospital-clinic-de-barcelona-barcelona"
@@ -1640,95 +1524,75 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "María del Mar Tormo Díaz",
+   "canonico": "Ana Pérez González",
    "variantes": [
-    "Mar Tormo",
-    "Maria del Mar TORMO DIAZ",
-    "Maria del Mar Tormo",
-    "Maria del Mar Tormo Diaz",
-    "Maria del Mar Tormo Díaz",
-    "María del Mar Tormo Diaz",
-    "María del Mar Tormo Díaz",
-    "Mª del Mar Tormo Diaz"
+    "Ana Perez Gonzalez",
+    "Ana Pérez",
+    "Ana Pérez González"
    ],
    "hospitales": [
-    "hospital-clinico-universitario-de-valencia-valencia"
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Ana Garrido Díaz",
+   "canonico": "Blanca Xicoy Cirici",
    "variantes": [
-    "Ana Garrido",
-    "Ana Garrido Diaz",
-    "Ana Garrido Díaz"
-   ],
-   "hospitales": [
-    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Gabriela Rodríguez Macías",
-   "variantes": [
-    "Gabriela Rodriguez",
-    "Gabriela Rodríguez",
-    "Gabriela Rodríguez Macias",
-    "Gabriela Rodríguez Macías"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Antonio García Guiñón",
-   "variantes": [
-    "Antonio GARCIA GUIÑÓN",
-    "Antonio Garcia",
-    "Antonio García",
-    "Antonio García Guiñón"
-   ],
-   "hospitales": [
-    "hospital-universitari-arnau-de-vilanova-de-la-gerencia-territorial-de-"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Rosa Coll Jorda",
-   "variantes": [
-    "Rosa Coll",
-    "Rosa Coll Jorda"
-   ],
-   "hospitales": [
-    "hospital-universitari-de-girona-dr-josep-trueta-girona",
-    "institut-catala-d-oncologia-girona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Montserrat Arnán Sangermán",
-   "variantes": [
-    "Montserrat Arnan",
-    "Montserrat Arnan Sangerman",
-    "Montserrat Arnán",
-    "Montserrat Arnán Sangermán"
-   ],
-   "hospitales": [
-    "bellvitge-university-hospital-l-hospitalet-de-llobregat",
-    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Susana Vives Polo",
-   "variantes": [
-    "Susana Vives",
-    "Susana Vives Polo"
+    "Blanca Xicoy",
+    "Blanca Xicoy Cirici",
+    "blanca Xicoy Cirici"
    ],
    "hospitales": [
     "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
     "institut-catala-d-oncologia-badalona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ramon Lecumberri Villamediana",
+   "variantes": [
+    "Ramon Lecumberri",
+    "Ramon Lecumberri Villamediana"
+   ],
+   "hospitales": [
+    "clinica-universidad-de-navarra-pamplona-iruna"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "María Esther González García",
+   "variantes": [
+    "Esther Gonzalez",
+    "Esther Gonzalez Garcia",
+    "Esther González",
+    "Esther González García",
+    "Maria Esther Gonzalez Garcia",
+    "Maria Esther Gonzalez García",
+    "Maria Esther González García",
+    "María Esther González",
+    "María Esther González García"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-cabuenes-gijon"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Francisco Javier de la Rubia Comos",
+   "variantes": [
+    "Francisco Javier De la Rubia Comos",
+    "Francisco Javier de la Rubia Comos",
+    "Javier De La Rubia",
+    "Javier De La Rubia Comos",
+    "Javier De la Rubia",
+    "Javier De la Rubia Comos",
+    "Javier de la Rubia",
+    "Javier de la Rubia Comos"
+   ],
+   "hospitales": [
+    "hospital-universitario-doctor-peset-valencia",
+    "hospital-universitario-dr-peset-aleixandre-valencia",
+    "hospital-universitario-y-politecnico-la-fe-valencia"
    ]
   },
   {
@@ -1745,86 +1609,16 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Antonia Cladera Serra",
+   "canonico": "Victor Manuel Jiménez Yuste",
    "variantes": [
-    "Antonia Cladera",
-    "Antonia Cladera Serra"
+    "Victor Jimenez Yuste",
+    "Victor Jiménez",
+    "Victor Jíménez",
+    "Victor Manuel Jiménez Yuste",
+    "Víctor Jiménez Yuste"
    ],
    "hospitales": [
-    "hospital-son-llatzer-palma"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Carmen BOTELLA PRIETO",
-   "variantes": [
-    "Carmen BOTELLA PRIETO",
-    "Carmen Botella",
-    "Carmen Botella Prieto"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-dr-balmis-alicante"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Josefina SERRANO LOPEZ",
-   "variantes": [
-    "Josefina SERRANO LOPEZ",
-    "Josefina Serrano",
-    "Josefina Serrano Lopez"
-   ],
-   "hospitales": [
-    "complejo-hospitalario-regional-reina-sofia-cordoba"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Eduardo Rodríguez Arbolí",
-   "variantes": [
-    "Eduardo RODRIGUEZ ARBOLI",
-    "Eduardo Rodriguez",
-    "Eduardo Rodriguez Arboli",
-    "Eduardo Rodríguez",
-    "Eduardo Rodríguez Arbolí"
-   ],
-   "hospitales": [
-    "hospital-virgen-del-rocio-sevilla"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "María Tasso Cereceda",
-   "variantes": [
-    "María Tasso",
-    "María Tasso Cereceda"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-de-alicante-alicante-alacant",
-    "hospital-general-universitario-dr-balmis-alicante"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Carolina Fuentes Socorro",
-   "variantes": [
-    "Carolina Fuentes",
-    "Carolina Fuentes Socorro"
-   ],
-   "hospitales": [
-    "hospital-universitario-y-politecnico-la-fe-valencia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Agueda Molinos Quintana",
-   "variantes": [
-    "Agueda Molinos",
-    "Agueda Molinos Quintana",
-    "Águeda Molinos"
-   ],
-   "hospitales": [
-    "hospital-virgen-del-rocio-sevilla"
+    "hospital-universitario-la-paz-madrid"
    ]
   },
   {
@@ -1839,6 +1633,22 @@
    ],
    "hospitales": [
     "complexo-hospitalario-universitario-a-coruna-coruna-a"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Adrián Mosquera Orgueira",
+   "variantes": [
+    "Adrian Mosquera",
+    "Adrian Mosquera Orgeira",
+    "Adrian Mosquera Orgueira",
+    "Adrián Mosquera",
+    "Adrián Mosquera Orgeira",
+    "Adrián Mosquera Orgueira"
+   ],
+   "hospitales": [
+    "complexo-hospitalario-universitario-de-santiago-santiago-de-compostela",
+    "universidade-de-santiago-de-compostela-santiago-de-compostela"
    ]
   },
   {
@@ -1863,6 +1673,19 @@
    "hospitales": [
     "hospital-de-la-santa-creu-i-sant-pau-barcelona",
     "hospital-universitari-mutua-terrassa-terrassa"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ángel Ramírez Payer",
+   "variantes": [
+    "Angel Ramirez",
+    "Angel Ramirez Payer",
+    "Ángel Ramirez Payer",
+    "Ángel Ramírez Payer"
+   ],
+   "hospitales": [
+    "hospital-universitario-central-de-asturias-oviedo"
    ]
   },
   {
@@ -1983,13 +1806,12 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Laura Rosiñol Dachs",
+   "canonico": "Jordi Esteve Reyner",
    "variantes": [
-    "Laura Rosinol",
-    "Laura Rosinol Dachs",
-    "Laura Rosiñol",
-    "Laura Rosiñol Dachs",
-    "Laura Rosiñol Dacsh"
+    "JORDI Esteve Reyner",
+    "Jordi Esteve",
+    "Jordi Esteve Reiner",
+    "Jordi Esteve Reyner"
    ],
    "hospitales": [
     "hospital-clinic-de-barcelona-barcelona"
@@ -1997,50 +1819,92 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Ramon Lecumberri Villamediana",
+   "canonico": "María del Mar Tormo Díaz",
    "variantes": [
-    "Ramon Lecumberri",
-    "Ramon Lecumberri Villamediana"
+    "Mar Tormo",
+    "Maria del Mar TORMO DIAZ",
+    "Maria del Mar Tormo",
+    "Maria del Mar Tormo Diaz",
+    "Maria del Mar Tormo Díaz",
+    "María del Mar Tormo Diaz",
+    "María del Mar Tormo Díaz",
+    "Mª del Mar Tormo Diaz"
    ],
    "hospitales": [
-    "clinica-universidad-de-navarra-pamplona-iruna"
+    "hospital-clinico-universitario-de-valencia-valencia"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "María Esther González García",
+   "canonico": "Ana Garrido Díaz",
    "variantes": [
-    "Esther Gonzalez",
-    "Esther Gonzalez Garcia",
-    "Esther González",
-    "Esther González García",
-    "Maria Esther Gonzalez Garcia",
-    "Maria Esther Gonzalez García",
-    "Maria Esther González García",
-    "María Esther González",
-    "María Esther González García"
+    "Ana Garrido",
+    "Ana Garrido Diaz",
+    "Ana Garrido Díaz"
    ],
    "hospitales": [
-    "hospital-universitario-de-cabuenes-gijon"
+    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Francisco Javier de la Rubia Comos",
+   "canonico": "Antonia Cladera Serra",
    "variantes": [
-    "Francisco Javier De la Rubia Comos",
-    "Francisco Javier de la Rubia Comos",
-    "Javier De La Rubia",
-    "Javier De La Rubia Comos",
-    "Javier De la Rubia",
-    "Javier De la Rubia Comos",
-    "Javier de la Rubia",
-    "Javier de la Rubia Comos"
+    "Antonia Cladera",
+    "Antonia Cladera Serra"
    ],
    "hospitales": [
-    "hospital-universitario-doctor-peset-valencia",
-    "hospital-universitario-dr-peset-aleixandre-valencia",
-    "hospital-universitario-y-politecnico-la-fe-valencia"
+    "hospital-son-llatzer-palma"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Antonio García Guiñón",
+   "variantes": [
+    "Antonio GARCIA GUIÑÓN",
+    "Antonio Garcia",
+    "Antonio García",
+    "Antonio García Guiñón"
+   ],
+   "hospitales": [
+    "hospital-universitari-arnau-de-vilanova-de-la-gerencia-territorial-de-"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Rosa Coll Jorda",
+   "variantes": [
+    "Rosa Coll",
+    "Rosa Coll Jorda"
+   ],
+   "hospitales": [
+    "hospital-universitari-de-girona-dr-josep-trueta-girona",
+    "institut-catala-d-oncologia-girona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Susana Vives Polo",
+   "variantes": [
+    "Susana Vives",
+    "Susana Vives Polo"
+   ],
+   "hospitales": [
+    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
+    "institut-catala-d-oncologia-badalona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Gabriela Rodríguez Macías",
+   "variantes": [
+    "Gabriela Rodriguez",
+    "Gabriela Rodríguez",
+    "Gabriela Rodríguez Macias",
+    "Gabriela Rodríguez Macías"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-gregorio-maranon-madrid"
    ]
   },
   {
@@ -2056,25 +1920,29 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Miquel Granell Gorrochategui",
+   "canonico": "Eduardo Rodríguez Arbolí",
    "variantes": [
-    "Miquel Granell",
-    "Miquel Granell Gorrochategui"
+    "Eduardo RODRIGUEZ ARBOLI",
+    "Eduardo Rodriguez",
+    "Eduardo Rodriguez Arboli",
+    "Eduardo Rodríguez",
+    "Eduardo Rodríguez Arbolí"
    ],
    "hospitales": [
-    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
+    "hospital-virgen-del-rocio-sevilla"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Adrián Alegre Amor",
+   "canonico": "Enrique María Ocio San Miguel",
    "variantes": [
-    "Adrian Alegre",
-    "Adrian Alegre Amor",
-    "Adrián Alegre Amor"
+    "Enrique Maria Ocio San Miguel",
+    "Enrique María Ocio San Miguel",
+    "Enrique Ocio",
+    "Enrique Ocio San Miguel"
    ],
    "hospitales": [
-    "hospital-universitario-de-la-princesa-madrid"
+    "hospital-universitario-marques-de-valdecilla-santander"
    ]
   },
   {
@@ -2093,11 +1961,62 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Adrián Segura Díaz",
+   "canonico": "Carmen BOTELLA PRIETO",
    "variantes": [
-    "Adrian Segura Diaz",
-    "Adrián Segura",
-    "Adrián Segura Díaz"
+    "Carmen BOTELLA PRIETO",
+    "Carmen Botella",
+    "Carmen Botella Prieto"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-dr-balmis-alicante"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Josefina SERRANO LOPEZ",
+   "variantes": [
+    "Josefina SERRANO LOPEZ",
+    "Josefina Serrano",
+    "Josefina Serrano Lopez"
+   ],
+   "hospitales": [
+    "complejo-hospitalario-regional-reina-sofia-cordoba"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Montserrat Arnán Sangermán",
+   "variantes": [
+    "Montserrat Arnan",
+    "Montserrat Arnan Sangerman",
+    "Montserrat Arnán",
+    "Montserrat Arnán Sangermán"
+   ],
+   "hospitales": [
+    "bellvitge-university-hospital-l-hospitalet-de-llobregat",
+    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Mercedes Gironella Mesa",
+   "variantes": [
+    "Mercedes Gironella",
+    "Mercedes Gironella Mesa"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Alexia Teresa Suárez Cabrera",
+   "variantes": [
+    "Alexia Suarez Cabrera",
+    "Alexia Suárez",
+    "Alexia Suárez Cabrera",
+    "Alexia Teresa Suarez Cabrera",
+    "Alexia Teresa Suárez Cabrera"
    ],
    "hospitales": [
     "complejo-hospitalario-universitario-de-gran-canaria-dr-negrin-las-palm"
@@ -2105,24 +2024,59 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "María Pilar Giraldo Castellano",
+   "canonico": "Pablo Javier Mozas Fernández",
    "variantes": [
-    "María Pilar Giraldo Castellano",
-    "Pilar Giraldo",
-    "Pilar Giraldo Castellano"
+    "Pablo Javier Mozas Fernandez",
+    "Pablo Javier Mozas Fernández",
+    "Pablo Mozas",
+    "Pablo Mozas Fernández"
    ],
    "hospitales": [
-    "clinica-quiron-zaragoza-s-a-zaragoza",
-    "hospital-quironsalud-zaragoza-zaragoza"
+    "hospital-clinic-de-barcelona-barcelona"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "María Laura Fox",
+   "canonico": "Maria Teresa Olave Rubio",
    "variantes": [
-    "Laura Fox",
-    "Maria Laura Fox",
-    "María Laura Fox"
+    "Maria Teresa Olave Rubio",
+    "Teresa Olave",
+    "Teresa Olave Rubio"
+   ],
+   "hospitales": [
+    "hospital-clinico-universitario-lozano-blesa-zaragoza"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Maria Angeles Medina Perez",
+   "variantes": [
+    "Angeles Medina",
+    "Angeles Medina Perez",
+    "Maria Angeles Medina Perez",
+    "Ángeles Medina Pérez"
+   ],
+   "hospitales": [
+    "hospital-costa-del-sol-marbella"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Eva Gimeno Vazquez",
+   "variantes": [
+    "Eva Gimeno",
+    "Eva Gimeno Vazquez"
+   ],
+   "hospitales": [
+    "hospital-del-mar-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Francesc Bosch Albareda",
+   "variantes": [
+    "Francesc Bosch",
+    "Francesc Bosch Albareda"
    ],
    "hospitales": [
     "hospital-universitari-vall-d-hebron-barcelona",
@@ -2131,37 +2085,83 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "José Valentín García Gutiérrez",
+   "canonico": "Javier Loscertales Pueyo",
    "variantes": [
-    "Jose Garcia Gutierrez",
-    "Jose Valentin Garcia Gutierrez",
-    "José Valentín García",
-    "José Valentín García Gutierrez",
-    "José Valentín García Gutiérrez",
-    "Valentin Garcia Guiterrez",
-    "Valentin Garcia-Gutiérrez",
-    "Valentín García",
-    "Valentín García Gutierrez",
-    "Valentín García Gutiérrez",
-    "Valentín García-Gutierrez",
-    "Valentín García-Gutiérrez"
+    "Javier Loscertales",
+    "Javier Loscertales Pueyo"
    ],
    "hospitales": [
-    "hospital-ramon-y-cajal-madrid"
+    "hospital-universitario-de-la-princesa-madrid"
    ]
   },
   {
    "tipo": "fusion",
-   "canonico": "Regina García Delgado",
+   "canonico": "Lucrecia Yáñez San Segundo",
    "variantes": [
-    "Regina Garcia",
-    "Regina Garcia Delgado",
-    "Regina Garcia-Delgado",
-    "Regina García Delgado",
-    "Regina García-Delgado"
+    "Lucrecia Yanez",
+    "Lucrecia Yanez San Segundo",
+    "Lucrecia Yañez",
+    "Lucrecia Yañez San Segundo",
+    "Lucrecia Yáñez",
+    "Lucrecia Yáñez San Segundo"
    ],
    "hospitales": [
-    "hospital-universitario-virgen-de-la-victoria-malaga"
+    "hospital-universitario-marques-de-valdecilla-santander"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Eduardo Ríos Herranz",
+   "variantes": [
+    "Eduardo Rios",
+    "Eduardo Rios Herranz",
+    "Eduardo Ríos",
+    "Eduardo Ríos Herranz"
+   ],
+   "hospitales": [
+    "hospital-universitario-virgen-de-valme-sevilla"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Francisco Javier De La Serna Torroba",
+   "variantes": [
+    "Francisco Javier De La Serna Torroba",
+    "Javier De la Serna",
+    "Javier de La Serna",
+    "Javier de la Serna",
+    "Javier de la Serna Torroba"
+   ],
+   "hospitales": [
+    "hospital-universitario-12-de-octubre-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Carla Oliveira Ramos",
+   "variantes": [
+    "Ana Carla De Oliveira Ramos",
+    "Ana Carla Oliveira Ramos",
+    "Ana Carla de Oliveira Ramos",
+    "Ana Oliveira"
+   ],
+   "hospitales": [
+    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Raúl Pérez López",
+   "variantes": [
+    "Raul Perez Lopez",
+    "Raul Perez López",
+    "Raùl Perez Lopez",
+    "Raúl Perez",
+    "Raúl Pérez Lopez",
+    "Raúl Pérez López"
+   ],
+   "hospitales": [
+    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
    ]
   },
   {
@@ -2211,247 +2211,6 @@
     "Maria Calbacho",
     "Maria Calbacho Robles",
     "María Calbacho Robles"
-   ],
-   "hospitales": [
-    "hospital-universitario-12-de-octubre-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Carolina Moreno Atanasio",
-   "variantes": [
-    "Carolina Moreno",
-    "Carolina Moreno Atanasio"
-   ],
-   "hospitales": [
-    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Serafin Morales Murillo",
-   "variantes": [
-    "Serafin Morales Murillo",
-    "Serafín Morales"
-   ],
-   "hospitales": [
-    "hospital-universitari-arnau-de-vilanova-de-la-gerencia-territorial-de-"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "David Beneitez Pastor",
-   "variantes": [
-    "David Beneitez",
-    "David Beneitez Pastor"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona",
-    "vall-d-hebron-institut-de-recerca-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Rubén Berrueco Moreno",
-   "variantes": [
-    "Ruben Berrueco",
-    "Ruben Berrueco Moreno",
-    "Rubén Berrueco",
-    "Rubén Berrueco Moreno"
-   ],
-   "hospitales": [
-    "hospital-de-sant-joan-de-deu-esplugues-de-llobregat"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Guillermo Orti Pascual",
-   "variantes": [
-    "Guillermo Orti",
-    "Guillermo Orti Pascual",
-    "Guillermo Ortí"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Rafael Francisco Duarte Palomino",
-   "variantes": [
-    "Rafael Duarte",
-    "Rafael Francisco Duarte Palomino"
-   ],
-   "hospitales": [
-    "hospital-universitario-puerta-de-hierro-de-majadahonda-majadahonda"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Jaime Sanz Caballer",
-   "variantes": [
-    "Jaime Caballer Sanz",
-    "Jaime Sanz",
-    "Jaime Sanz Caballer"
-   ],
-   "hospitales": [
-    "hospital-universitario-y-politecnico-la-fe-valencia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Anabelle Chinea Rodríguez",
-   "variantes": [
-    "Anabelle Chinea",
-    "Anabelle Chinea Rodríguez"
-   ],
-   "hospitales": [
-    "hospital-ramon-y-cajal-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Jordi López Pardo",
-   "variantes": [
-    "Jordi Lopez",
-    "Jordi Lopez Pardo",
-    "Jordi López Pardo"
-   ],
-   "hospitales": [
-    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Fernando Escalante Barrigón",
-   "variantes": [
-    "Fernando Escalante",
-    "Fernando Escalante Barrigon",
-    "Fernando Escalante Barrigón"
-   ],
-   "hospitales": [
-    "area-de-salud-de-leon-y-el-bierzo-leon",
-    "hospital-de-leon-complejo-asistencial-universitario-de-leon-leon"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Paz Ribas García",
-   "variantes": [
-    "Maria Paz Ribas",
-    "Paz Ribas",
-    "Paz Ribas Garcia",
-    "Paz Ribas García"
-   ],
-   "hospitales": [
-    "hospital-universitario-dr-peset-aleixandre-valencia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "María Magdalena Alcalá Peña",
-   "variantes": [
-    "Magdalena Alcala",
-    "María Magdalena Alcalá",
-    "María Magdalena Alcalá Peña"
-   ],
-   "hospitales": [
-    "hospital-materno-infantil-de-malaga-hospital-regional-universitario-de"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Enriqueta Felip Font",
-   "variantes": [
-    "Enriqueta Felip",
-    "Enriqueta Felip Font"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Julio Delgado González",
-   "variantes": [
-    "Julio Delgado",
-    "Julio Delgado Gonzalez",
-    "Julio Delgado González"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Triguero Moreno",
-   "variantes": [
-    "Ana Triguero",
-    "Ana Triguero Moreno"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Xabier Gutiérrez López de Ocáriz",
-   "variantes": [
-    "Xabier Gutierrez Lopez de Ocariz",
-    "Xabier Gutierrez López de Ocariz",
-    "Xabier Gutiérrez",
-    "Xabier Gutiérrez López de Ocáriz"
-   ],
-   "hospitales": [
-    "hospital-universitario-araba-sede-txagorritxu-vitoria-gasteiz",
-    "hospital-universitario-araba-vitoria"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ricarda García Sánchez",
-   "variantes": [
-    "Ricarda Garcia",
-    "Ricarda Garcia Sanchez",
-    "Ricarda Garcia Sánchez",
-    "Ricarda García Sanchez",
-    "Ricarda García Sánchez"
-   ],
-   "hospitales": [
-    "hospital-universitario-virgen-de-la-victoria-malaga"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "José Juan Rifón Roca",
-   "variantes": [
-    "Jose Rifon",
-    "José Juan Rifón",
-    "José Juan Rifón Roca",
-    "José Rifón Roca"
-   ],
-   "hospitales": [
-    "clinica-universidad-de-navarra-pamplona-iruna"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Maria Dolores Caballero Barrigon",
-   "variantes": [
-    "Dolores Caballero",
-    "Maria Dolores Caballero Barrigon"
-   ],
-   "hospitales": [
-    "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Maria Liz Paciello Coronel",
-   "variantes": [
-    "Maria Liz Paciello",
-    "Maria Liz Paciello Coronel",
-    "Maria Paciello"
    ],
    "hospitales": [
     "hospital-universitario-12-de-octubre-madrid"
@@ -2535,6 +2294,54 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Julio Delgado González",
+   "variantes": [
+    "Julio Delgado",
+    "Julio Delgado Gonzalez",
+    "Julio Delgado González"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "José Juan Rifón Roca",
+   "variantes": [
+    "Jose Rifon",
+    "José Juan Rifón",
+    "José Juan Rifón Roca",
+    "José Rifón Roca"
+   ],
+   "hospitales": [
+    "clinica-universidad-de-navarra-pamplona-iruna"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Maria Dolores Caballero Barrigon",
+   "variantes": [
+    "Dolores Caballero",
+    "Maria Dolores Caballero Barrigon"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Maria Liz Paciello Coronel",
+   "variantes": [
+    "Maria Liz Paciello",
+    "Maria Liz Paciello Coronel",
+    "Maria Paciello"
+   ],
+   "hospitales": [
+    "hospital-universitario-12-de-octubre-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Carlos Grande García",
    "variantes": [
     "Carlos Grande",
@@ -2565,42 +2372,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Cristina Díaz de Heredia",
-   "variantes": [
-    "Cristina Diaz-de-Heredia",
-    "Cristina Díaz",
-    "Cristina Díaz de Heredia"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Joan Cid Vidal",
-   "variantes": [
-    "Joan Cid",
-    "Joan Cid Vidal"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ignacio Casas Avilés",
-   "variantes": [
-    "Ignacio Casas",
-    "Ignacio Casas Aviles",
-    "Ignacio Casas Avilés",
-    "Ignacio Casas-Aviles"
-   ],
-   "hospitales": [
-    "hospital-san-pedro-de-alcantara-caceres"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "Estrella Carrillo Cruz",
    "variantes": [
     "Estrella Carrillo",
@@ -2608,6 +2379,44 @@
    ],
    "hospitales": [
     "hospital-virgen-del-rocio-sevilla"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Anna María Sureda Balari",
+   "variantes": [
+    "Anna María Sureda",
+    "Anna María Sureda Balari",
+    "Anna Sureda",
+    "Anna Sureda Baladi",
+    "Anna Sureda Balari",
+    "Anna Sureda Balarí"
+   ],
+   "hospitales": [
+    "ico-l-hospitalet-hospital-duran-i-reynals-barcelona",
+    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Serafin Morales Murillo",
+   "variantes": [
+    "Serafin Morales Murillo",
+    "Serafín Morales"
+   ],
+   "hospitales": [
+    "hospital-universitari-arnau-de-vilanova-de-la-gerencia-territorial-de-"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Anabelle Chinea Rodríguez",
+   "variantes": [
+    "Anabelle Chinea",
+    "Anabelle Chinea Rodríguez"
+   ],
+   "hospitales": [
+    "hospital-ramon-y-cajal-madrid"
    ]
   },
   {
@@ -2640,18 +2449,48 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Anna María Sureda Balari",
+   "canonico": "Guillermo Orti Pascual",
    "variantes": [
-    "Anna María Sureda",
-    "Anna María Sureda Balari",
-    "Anna Sureda",
-    "Anna Sureda Baladi",
-    "Anna Sureda Balari",
-    "Anna Sureda Balarí"
+    "Guillermo Orti",
+    "Guillermo Orti Pascual",
+    "Guillermo Ortí"
    ],
    "hospitales": [
-    "ico-l-hospitalet-hospital-duran-i-reynals-barcelona",
-    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Rafael Francisco Duarte Palomino",
+   "variantes": [
+    "Rafael Duarte",
+    "Rafael Francisco Duarte Palomino"
+   ],
+   "hospitales": [
+    "hospital-universitario-puerta-de-hierro-de-majadahonda-majadahonda"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Jaime Sanz Caballer",
+   "variantes": [
+    "Jaime Caballer Sanz",
+    "Jaime Sanz",
+    "Jaime Sanz Caballer"
+   ],
+   "hospitales": [
+    "hospital-universitario-y-politecnico-la-fe-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Enriqueta Felip Font",
+   "variantes": [
+    "Enriqueta Felip",
+    "Enriqueta Felip Font"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -2664,6 +2503,68 @@
    ],
    "hospitales": [
     "hospital-universitario-la-paz-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "David Beneitez Pastor",
+   "variantes": [
+    "David Beneitez",
+    "David Beneitez Pastor"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona",
+    "vall-d-hebron-institut-de-recerca-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Jordi López Pardo",
+   "variantes": [
+    "Jordi Lopez",
+    "Jordi Lopez Pardo",
+    "Jordi López Pardo"
+   ],
+   "hospitales": [
+    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Fernando Escalante Barrigón",
+   "variantes": [
+    "Fernando Escalante",
+    "Fernando Escalante Barrigon",
+    "Fernando Escalante Barrigón"
+   ],
+   "hospitales": [
+    "area-de-salud-de-leon-y-el-bierzo-leon",
+    "hospital-de-leon-complejo-asistencial-universitario-de-leon-leon"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Paz Ribas García",
+   "variantes": [
+    "Maria Paz Ribas",
+    "Paz Ribas",
+    "Paz Ribas Garcia",
+    "Paz Ribas García"
+   ],
+   "hospitales": [
+    "hospital-universitario-dr-peset-aleixandre-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "María Magdalena Alcalá Peña",
+   "variantes": [
+    "Magdalena Alcala",
+    "María Magdalena Alcalá",
+    "María Magdalena Alcalá Peña"
+   ],
+   "hospitales": [
+    "hospital-materno-infantil-de-malaga-hospital-regional-universitario-de"
    ]
   },
   {
@@ -2690,6 +2591,31 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Rubén Berrueco Moreno",
+   "variantes": [
+    "Ruben Berrueco",
+    "Ruben Berrueco Moreno",
+    "Rubén Berrueco",
+    "Rubén Berrueco Moreno"
+   ],
+   "hospitales": [
+    "hospital-de-sant-joan-de-deu-esplugues-de-llobregat"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Cristina Díaz de Heredia",
+   "variantes": [
+    "Cristina Diaz-de-Heredia",
+    "Cristina Díaz",
+    "Cristina Díaz de Heredia"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Irene García Cadenas",
    "variantes": [
     "Irene Garcia",
@@ -2701,15 +2627,87 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Jorge Labrador Gómez",
+   "canonico": "Ignacio Casas Avilés",
    "variantes": [
-    "Jorge Labrador",
-    "Jorge Labrador Gomez",
-    "Jorge Labrador Gómez"
+    "Ignacio Casas",
+    "Ignacio Casas Aviles",
+    "Ignacio Casas Avilés",
+    "Ignacio Casas-Aviles"
    ],
    "hospitales": [
-    "hospital-universitario-de-burgos-burgos",
-    "hospital-universitario-de-burgos-complejo-asistencial-univer-de-burgos"
+    "hospital-san-pedro-de-alcantara-caceres"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Carolina Moreno Atanasio",
+   "variantes": [
+    "Carolina Moreno",
+    "Carolina Moreno Atanasio"
+   ],
+   "hospitales": [
+    "hospital-de-la-santa-creu-i-sant-pau-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Joan Cid Vidal",
+   "variantes": [
+    "Joan Cid",
+    "Joan Cid Vidal"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Xabier Gutiérrez López de Ocáriz",
+   "variantes": [
+    "Xabier Gutierrez Lopez de Ocariz",
+    "Xabier Gutierrez López de Ocariz",
+    "Xabier Gutiérrez",
+    "Xabier Gutiérrez López de Ocáriz"
+   ],
+   "hospitales": [
+    "hospital-universitario-araba-sede-txagorritxu-vitoria-gasteiz",
+    "hospital-universitario-araba-vitoria"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ricarda García Sánchez",
+   "variantes": [
+    "Ricarda Garcia",
+    "Ricarda Garcia Sanchez",
+    "Ricarda Garcia Sánchez",
+    "Ricarda García Sanchez",
+    "Ricarda García Sánchez"
+   ],
+   "hospitales": [
+    "hospital-universitario-virgen-de-la-victoria-malaga"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Triguero Moreno",
+   "variantes": [
+    "Ana Triguero",
+    "Ana Triguero Moreno"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Daniel Morillo Giles",
+   "variantes": [
+    "Daniel Morillo",
+    "Daniel Morillo Giles"
+   ],
+   "hospitales": [
+    "hospital-universitario-fundacion-jimenez-diaz-madrid"
    ]
   },
   {
@@ -2753,29 +2751,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Santiago Osorio Prendes",
-   "variantes": [
-    "Santiago Osorio",
-    "Santiago Osorio Predes",
-    "Santiago Osorio Prendes"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Sabela Bobillo Varela",
-   "variantes": [
-    "Sabela Bobillo",
-    "Sabela Bobillo Varela"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "María Díez Campelo",
    "variantes": [
     "Maria Diez",
@@ -2786,6 +2761,19 @@
    ],
    "hospitales": [
     "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Jorge Labrador Gómez",
+   "variantes": [
+    "Jorge Labrador",
+    "Jorge Labrador Gomez",
+    "Jorge Labrador Gómez"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-burgos-burgos",
+    "hospital-universitario-de-burgos-complejo-asistencial-univer-de-burgos"
    ]
   },
   {
@@ -2832,23 +2820,10 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Gloria Inés Iacoboni García-Calvo",
+   "canonico": "Sergio Ramos Cillan",
    "variantes": [
-    "Gloria Iacoboni",
-    "Gloria Iacoboni Garcia-Calvo",
-    "Gloria Ines Iacoboni Garcia-Calvo",
-    "Gloria Inés Iacoboni García-Calvo"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Daniel Morillo Giles",
-   "variantes": [
-    "Daniel Morillo",
-    "Daniel Morillo Giles"
+    "Sergio Ramos",
+    "Sergio Ramos Cillan"
    ],
    "hospitales": [
     "hospital-universitario-fundacion-jimenez-diaz-madrid"
@@ -2867,13 +2842,106 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Sergio Ramos Cillan",
+   "canonico": "Gloria Inés Iacoboni García-Calvo",
    "variantes": [
-    "Sergio Ramos",
-    "Sergio Ramos Cillan"
+    "Gloria Iacoboni",
+    "Gloria Iacoboni Garcia-Calvo",
+    "Gloria Ines Iacoboni Garcia-Calvo",
+    "Gloria Inés Iacoboni García-Calvo"
    ],
    "hospitales": [
-    "hospital-universitario-fundacion-jimenez-diaz-madrid"
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Eva Giné Soca",
+   "variantes": [
+    "Eva Gine",
+    "Eva Gine Soca",
+    "Eva Giné",
+    "Eva Giné Soca"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Marín Niebla",
+   "variantes": [
+    "Ana Marin Niebla",
+    "Ana Marin-Niebla",
+    "Ana Marín",
+    "Ana Marín Niebla",
+    "Ana-Marin Niebla"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona",
+    "vall-d-hebron-institute-of-research-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Gonzalo Carreño Gómez-Tarragona",
+   "variantes": [
+    "Gonzalo Carreño",
+    "Gonzalo Carreño Gomez- Tarragona",
+    "Gonzalo Carreño Gómez-Tarragona"
+   ],
+   "hospitales": [
+    "hospital-universitario-12-de-octubre-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Pau Abrisqueta Costa",
+   "variantes": [
+    "Pau Abrisqueta",
+    "Pau Abrisqueta Acosta",
+    "Pau Abrisqueta Costa",
+    "Pau Abrisqueta costa"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Berta González Martínez",
+   "variantes": [
+    "Berta González",
+    "Berta González Martínez"
+   ],
+   "hospitales": [
+    "hospital-universitario-la-paz-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Alba Rubio San Simón",
+   "variantes": [
+    "Alba Rubio",
+    "Alba Rubio San Simon",
+    "Alba Rubio San Simón"
+   ],
+   "hospitales": [
+    "hospital-infantil-universitario-nino-jesus-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Felipe de Arriba de la Fuente",
+   "variantes": [
+    "Felipe Arriba de la Fuente",
+    "Felipe De Arriba",
+    "Felipe De Arriba De la Fuente",
+    "Felipe De Arriba de la Fuente",
+    "Felipe de Arriba",
+    "Felipe de Arriba de la Fuente"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-morales-meseguer-murcia"
    ]
   },
   {
@@ -2903,13 +2971,13 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Armando Mena Duran",
+   "canonico": "Pere Barba Suñol",
    "variantes": [
-    "Armando Mena",
-    "Armando Mena Duran"
+    "Pere Barba",
+    "Pere Barba Suñol"
    ],
    "hospitales": [
-    "consorcio-hospital-general-universitario-de-valencia-valencia"
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -2925,15 +2993,37 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Sara Villar Fernández",
+   "canonico": "Armando Mena Duran",
    "variantes": [
-    "Sara Villar",
-    "Sara Villar Fernandez",
-    "Sara Villar Fernández"
+    "Armando Mena",
+    "Armando Mena Duran"
    ],
    "hospitales": [
-    "clinica-universidad-de-navarra-madrid",
-    "clinica-universidad-de-navarra-pamplona-iruna"
+    "consorcio-hospital-general-universitario-de-valencia-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Guillermo Rodríguez García",
+   "variantes": [
+    "Guillermo Rodriguez Garcia",
+    "Guillermo Rodriguez García",
+    "Guillermo Rodríguez",
+    "Guillermo Rodríguez García"
+   ],
+   "hospitales": [
+    "hospital-virgen-del-rocio-sevilla"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Teresa Arquero Portero",
+   "variantes": [
+    "Teresa Arquero",
+    "Teresa Arquero Portero"
+   ],
+   "hospitales": [
+    "hospital-universitario-fundacion-jimenez-diaz-madrid"
    ]
   },
   {
@@ -2945,28 +3035,6 @@
    ],
    "hospitales": [
     "hospital-universitario-lucus-augusti-lugo"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Alonso Piérola",
-   "variantes": [
-    "Ana Alonso",
-    "Ana Alonso Piérola"
-   ],
-   "hospitales": [
-    "clinica-universidad-de-navarra-pamplona-iruna"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Pere Barba Suñol",
-   "variantes": [
-    "Pere Barba",
-    "Pere Barba Suñol"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -3008,6 +3076,19 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Sara Villar Fernández",
+   "variantes": [
+    "Sara Villar",
+    "Sara Villar Fernandez",
+    "Sara Villar Fernández"
+   ],
+   "hospitales": [
+    "clinica-universidad-de-navarra-madrid",
+    "clinica-universidad-de-navarra-pamplona-iruna"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "María Casanova Espinosa",
    "variantes": [
     "Maria Casanova",
@@ -3022,161 +3103,14 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Guillermo Rodríguez García",
+   "canonico": "Santiago Osorio Prendes",
    "variantes": [
-    "Guillermo Rodriguez Garcia",
-    "Guillermo Rodriguez García",
-    "Guillermo Rodríguez",
-    "Guillermo Rodríguez García"
+    "Santiago Osorio",
+    "Santiago Osorio Predes",
+    "Santiago Osorio Prendes"
    ],
    "hospitales": [
-    "hospital-virgen-del-rocio-sevilla"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Teresa Arquero Portero",
-   "variantes": [
-    "Teresa Arquero",
-    "Teresa Arquero Portero"
-   ],
-   "hospitales": [
-    "hospital-universitario-fundacion-jimenez-diaz-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Felipe de Arriba de la Fuente",
-   "variantes": [
-    "Felipe Arriba de la Fuente",
-    "Felipe De Arriba",
-    "Felipe De Arriba De la Fuente",
-    "Felipe De Arriba de la Fuente",
-    "Felipe de Arriba",
-    "Felipe de Arriba de la Fuente"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-morales-meseguer-murcia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Berta González Martínez",
-   "variantes": [
-    "Berta González",
-    "Berta González Martínez"
-   ],
-   "hospitales": [
-    "hospital-universitario-la-paz-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Alba Rubio San Simón",
-   "variantes": [
-    "Alba Rubio",
-    "Alba Rubio San Simon",
-    "Alba Rubio San Simón"
-   ],
-   "hospitales": [
-    "hospital-infantil-universitario-nino-jesus-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Pau Abrisqueta Costa",
-   "variantes": [
-    "Pau Abrisqueta",
-    "Pau Abrisqueta Acosta",
-    "Pau Abrisqueta Costa",
-    "Pau Abrisqueta costa"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Gonzalo Carreño Gómez-Tarragona",
-   "variantes": [
-    "Gonzalo Carreño",
-    "Gonzalo Carreño Gomez- Tarragona",
-    "Gonzalo Carreño Gómez-Tarragona"
-   ],
-   "hospitales": [
-    "hospital-universitario-12-de-octubre-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Eva Giné Soca",
-   "variantes": [
-    "Eva Gine",
-    "Eva Gine Soca",
-    "Eva Giné",
-    "Eva Giné Soca"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Marín Niebla",
-   "variantes": [
-    "Ana Marin Niebla",
-    "Ana Marin-Niebla",
-    "Ana Marín",
-    "Ana Marín Niebla",
-    "Ana-Marin Niebla"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona",
-    "vall-d-hebron-institute-of-research-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Maria Cristina de Barrenetxea Lekue",
-   "variantes": [
-    "Cristina Barrenetxea",
-    "Maria Cristina de Barrenetxea Lekue"
-   ],
-   "hospitales": [
-    "hospital-universitario-basurto-bilbao"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Rafael Andreu Lapiedra",
-   "variantes": [
-    "Rafael Andreu",
-    "Rafael Andreu Lapiedra"
-   ],
-   "hospitales": [
-    "hospital-universitario-y-politecnico-la-fe-valencia"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Magdalena Sierra Pacho",
-   "variantes": [
-    "Magdalena Sierra",
-    "Magdalena Sierra Pacho"
-   ],
-   "hospitales": [
-    "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Gloria Inés Lacoboni Garcia Calvo",
-   "variantes": [
-    "Gloria Inés Lacoboni Garcia Calvo",
-    "Gloria LACOBONI"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
+    "hospital-general-universitario-gregorio-maranon-madrid"
    ]
   },
   {
@@ -3206,6 +3140,28 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Maria Cristina de Barrenetxea Lekue",
+   "variantes": [
+    "Cristina Barrenetxea",
+    "Maria Cristina de Barrenetxea Lekue"
+   ],
+   "hospitales": [
+    "hospital-universitario-basurto-bilbao"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Rafael Andreu Lapiedra",
+   "variantes": [
+    "Rafael Andreu",
+    "Rafael Andreu Lapiedra"
+   ],
+   "hospitales": [
+    "hospital-universitario-y-politecnico-la-fe-valencia"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Joan Bargay Lleonart",
    "variantes": [
     "Joan Bargay",
@@ -3213,6 +3169,50 @@
    ],
    "hospitales": [
     "hospital-son-llatzer-palma"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Anna Gaya Valls",
+   "variantes": [
+    "Anna Gaya",
+    "Anna Gaya Valls"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Magdalena Sierra Pacho",
+   "variantes": [
+    "Magdalena Sierra",
+    "Magdalena Sierra Pacho"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Gloria Inés Lacoboni Garcia Calvo",
+   "variantes": [
+    "Gloria Inés Lacoboni Garcia Calvo",
+    "Gloria LACOBONI"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Alonso Piérola",
+   "variantes": [
+    "Ana Alonso",
+    "Ana Alonso Piérola"
+   ],
+   "hospitales": [
+    "clinica-universidad-de-navarra-pamplona-iruna"
    ]
   },
   {
@@ -3237,56 +3237,6 @@
    "hospitales": [
     "hospital-clinic-de-barcelona-barcelona",
     "hospital-universitario-12-de-octubre-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Anna Gaya Valls",
-   "variantes": [
-    "Anna Gaya",
-    "Anna Gaya Valls"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ramón García Sanz",
-   "variantes": [
-    "Ramon Garcia Sanz",
-    "Ramón Garcia Sanz",
-    "Ramón García",
-    "Ramón García Sanz",
-    "Ramón García-Sanz"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid",
-    "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Antonia Rodríguez Izquierdo",
-   "variantes": [
-    "Antonia Rodriguez",
-    "Antonia Rodríguez",
-    "Antonia Rodríguez Izquierdo"
-   ],
-   "hospitales": [
-    "hospital-universitario-12-de-octubre-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "José Luis Sastre Moral",
-   "variantes": [
-    "Jose Luis Sastre Moral",
-    "José Luis Sastre Moral",
-    "José Sastre"
-   ],
-   "hospitales": [
-    "complejo-hospitalario-universitario-de-ourense-ourense"
    ]
   },
   {
@@ -3348,6 +3298,80 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "José Luis Sastre Moral",
+   "variantes": [
+    "Jose Luis Sastre Moral",
+    "José Luis Sastre Moral",
+    "José Sastre"
+   ],
+   "hospitales": [
+    "complejo-hospitalario-universitario-de-ourense-ourense"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ramón García-Sanz",
+   "variantes": [
+    "Ramon Garcia Sanz",
+    "Ramón Garcia Sanz",
+    "Ramón García",
+    "Ramón García Sanz",
+    "Ramón García-Sanz"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-gregorio-maranon-madrid",
+    "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Antonia Rodríguez Izquierdo",
+   "variantes": [
+    "Antonia Rodriguez",
+    "Antonia Rodríguez",
+    "Antonia Rodríguez Izquierdo"
+   ],
+   "hospitales": [
+    "hospital-universitario-12-de-octubre-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Sabela Bobillo Varela",
+   "variantes": [
+    "Sabela Bobillo",
+    "Sabela Bobillo Varela"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Joaquín Sánchez García",
+   "variantes": [
+    "Joaquin Sánchez",
+    "Joaquin Sánchez Gutiérrez",
+    "Joaquín Sánchez",
+    "Joaquín Sánchez García"
+   ],
+   "hospitales": [
+    "complejo-hospitalario-regional-reina-sofia-cordoba"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Lucía López Corral",
+   "variantes": [
+    "Lucia Lopez",
+    "Lucía López Corral"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Jaime Verdú Amorós",
    "variantes": [
     "Jaime Verdú",
@@ -3377,30 +3401,6 @@
    ],
    "hospitales": [
     "university-hospital-son-espases-palma"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Lucía López Corral",
-   "variantes": [
-    "Lucia Lopez",
-    "Lucía López Corral"
-   ],
-   "hospitales": [
-    "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Joaquín Sánchez García",
-   "variantes": [
-    "Joaquin Sánchez",
-    "Joaquin Sánchez Gutiérrez",
-    "Joaquín Sánchez",
-    "Joaquín Sánchez García"
-   ],
-   "hospitales": [
-    "complejo-hospitalario-regional-reina-sofia-cordoba"
    ]
   },
   {
@@ -3451,17 +3451,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Antonio Molinés Honrubia",
-   "variantes": [
-    "Antonio Molinés",
-    "Antonio Molinés Honrubia"
-   ],
-   "hospitales": [
-    "complejo-hospitalario-universitario-insular-materno-infantil-las-palma"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "Ana Isabel Jiménez Ubieto",
    "variantes": [
     "Ana Isabel Jimenez Ubieto",
@@ -3474,6 +3463,17 @@
    ],
    "hospitales": [
     "hospital-universitario-12-de-octubre-madrid"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Antonio Molinés Honrubia",
+   "variantes": [
+    "Antonio Molinés",
+    "Antonio Molinés Honrubia"
+   ],
+   "hospitales": [
+    "complejo-hospitalario-universitario-insular-materno-infantil-las-palma"
    ]
   },
   {
@@ -3508,20 +3508,6 @@
    ],
    "hospitales": [
     "institut-catala-d-oncologia-badalona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Francisca María Hernandez Mohedo",
-   "variantes": [
-    "Francisca Hernandez",
-    "Francisca Hernandez Mohedo",
-    "Francisca Hernández",
-    "Francisca Hernández Mohedo",
-    "Francisca María Hernandez Mohedo"
-   ],
-   "hospitales": [
-    "hospital-universitario-virgen-de-las-nieves-granada"
    ]
   },
   {
@@ -3572,6 +3558,18 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Marcos González Díaz",
+   "variantes": [
+    "Marcos Gonzalez Diaz",
+    "Marcos González",
+    "Marcos González Díaz"
+   ],
+   "hospitales": [
+    "hospital-universitario-de-salamanca-salamanca"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Antonia Pascual Martinez",
    "variantes": [
     "Antonia Pascual",
@@ -3583,14 +3581,15 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Marcos González Díaz",
+   "canonico": "Christelle Ferra Coll",
    "variantes": [
-    "Marcos Gonzalez Diaz",
-    "Marcos González",
-    "Marcos González Díaz"
+    "Christelle Ferra",
+    "Christelle Ferra Coll",
+    "Christelle Ferrà"
    ],
    "hospitales": [
-    "hospital-universitario-de-salamanca-salamanca"
+    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
+    "institut-catala-d-oncologia-badalona"
    ]
   },
   {
@@ -3619,17 +3618,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Anna Angona Figueras",
-   "variantes": [
-    "Anna Angona",
-    "Anna Angona Figueras"
-   ],
-   "hospitales": [
-    "institut-catala-d-oncologia-girona"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "Gillermo Rodríguez García",
    "variantes": [
     "Gillermo Rodríguez",
@@ -3641,15 +3629,26 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Christelle Ferra Coll",
+   "canonico": "Anna Angona Figueras",
    "variantes": [
-    "Christelle Ferra",
-    "Christelle Ferra Coll",
-    "Christelle Ferrà"
+    "Anna Angona",
+    "Anna Angona Figueras"
    ],
    "hospitales": [
-    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
-    "institut-catala-d-oncologia-badalona"
+    "institut-catala-d-oncologia-girona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Francisca María Hernandez Mohedo",
+   "variantes": [
+    "Francisca Hernandez",
+    "Francisca Hernandez Mohedo",
+    "Francisca Hernández",
+    "Francisca María Hernandez Mohedo"
+   ],
+   "hospitales": [
+    "hospital-universitario-virgen-de-las-nieves-granada"
    ]
   },
   {
@@ -3732,24 +3731,35 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Maria Raquel de Paz Arias",
+   "canonico": "Jesús M Hernández Rivas",
    "variantes": [
-    "Maria Raquel de Paz Arias",
-    "Marta Morado Arias"
+    "Jesús M Hernández Rivas",
+    "Jesús María Hernández Rivas"
    ],
    "hospitales": [
-    "hospital-universitario-la-paz-madrid"
+    "hospital-universitario-de-salamanca-salamanca"
    ]
   },
   {
    "tipo": "duplicado",
-   "canonico": "Pau Abrisqueta Costa",
+   "canonico": "Jose L. Fuster",
    "variantes": [
-    "Pau Abrisqueta Costa",
-    "Paul Abrisqueta Costa"
+    "Jose L. Fuster",
+    "Jose Luis Fuster Soler"
    ],
    "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
+    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Jose M Moraleda",
+   "variantes": [
+    "Jose M Moraleda",
+    "Jose Maria Moraleda"
+   ],
+   "hospitales": [
+    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
    ]
   },
   {
@@ -3787,21 +3797,65 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Ana Alfonso Piérola",
+   "canonico": "Pau Abrisqueta Costa",
    "variantes": [
-    "Ana Alfonso Piérola",
-    "Ana Alonso Piérola"
+    "Pau Abrisqueta Costa",
+    "Paul Abrisqueta Costa"
    ],
    "hospitales": [
-    "clinica-universidad-de-navarra-pamplona-iruna"
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
    "tipo": "duplicado",
-   "canonico": "Jesús Fernando Sanmiguel Izquierdo",
+   "canonico": "Gabriela Rodríguez Macías",
    "variantes": [
-    "Jesús Fernando Sanmiguel Izquierdo",
-    "Jesús San Miguel Izquierdo"
+    "Gabriela Rodríguez Macías",
+    "Gabriella Rodriguez Macias"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-gregorio-maranon-madrid"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Cristina Encimas Rodriguez",
+   "variantes": [
+    "Cristina Encimas Rodriguez",
+    "Cristina Encinas Rodríguez"
+   ],
+   "hospitales": [
+    "hospital-general-universitario-gregorio-maranon-madrid"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Antonio Manuel Guitiérrez García",
+   "variantes": [
+    "Antonio Manuel Guitiérrez García",
+    "Antonio Manuel Gutiérrez García"
+   ],
+   "hospitales": [
+    "university-hospital-son-espases-palma"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Jose María Pérez Hurtado de Mendoza",
+   "variantes": [
+    "Jose María Pérez Hurtado de Mendoza",
+    "José Antonio Pérez Simón"
+   ],
+   "hospitales": [
+    "hospital-virgen-del-rocio-sevilla"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Ana Alfonso Piérola",
+   "variantes": [
+    "Ana Alfonso Piérola",
+    "Ana Alonso Piérola"
    ],
    "hospitales": [
     "clinica-universidad-de-navarra-pamplona-iruna"
@@ -3820,68 +3874,13 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Albert Oriol Rocafiguera",
+   "canonico": "Jesús Fernando Sanmiguel Izquierdo",
    "variantes": [
-    "Albert Oriol Rocafiguera",
-    "Alberto Oriol Rocafiguera"
+    "Jesús Fernando Sanmiguel Izquierdo",
+    "Jesús San Miguel Izquierdo"
    ],
    "hospitales": [
-    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Jesús M Hernández Rivas",
-   "variantes": [
-    "Jesús M Hernández Rivas",
-    "Jesús María Hernández Rivas"
-   ],
-   "hospitales": [
-    "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Jose María Pérez Hurtado de Mendoza",
-   "variantes": [
-    "Jose María Pérez Hurtado de Mendoza",
-    "José Antonio Pérez Simón"
-   ],
-   "hospitales": [
-    "hospital-virgen-del-rocio-sevilla"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Monserrat Arnan Sangerman",
-   "variantes": [
-    "Monserrat Arnan Sangerman",
-    "Montserrat Arnán Sangermán"
-   ],
-   "hospitales": [
-    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Jose M Moraleda",
-   "variantes": [
-    "Jose M Moraleda",
-    "Jose Maria Moraleda"
-   ],
-   "hospitales": [
-    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Jose L. Fuster",
-   "variantes": [
-    "Jose L. Fuster",
-    "Jose Luis Fuster Soler"
-   ],
-   "hospitales": [
-    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+    "clinica-universidad-de-navarra-pamplona-iruna"
    ]
   },
   {
@@ -3919,6 +3918,28 @@
   },
   {
    "tipo": "duplicado",
+   "canonico": "Maria Raquel de Paz Arias",
+   "variantes": [
+    "Maria Raquel de Paz Arias",
+    "Marta Morado Arias"
+   ],
+   "hospitales": [
+    "hospital-universitario-la-paz-madrid"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Monserrat Arnan Sangerman",
+   "variantes": [
+    "Monserrat Arnan Sangerman",
+    "Montserrat Arnán Sangermán"
+   ],
+   "hospitales": [
+    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
+   ]
+  },
+  {
+   "tipo": "duplicado",
    "canonico": "Ferran VALL-LLOVERO CALMET",
    "variantes": [
     "Ferran VALL-LLOVERO CALMET",
@@ -3948,28 +3969,6 @@
    ],
    "hospitales": [
     "hospital-universitari-mutua-terrassa-terrassa"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Cristina Encimas Rodriguez",
-   "variantes": [
-    "Cristina Encimas Rodriguez",
-    "Cristina Encinas Rodríguez"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Gabriela Rodríguez Macías",
-   "variantes": [
-    "Gabriela Rodríguez Macías",
-    "Gabriella Rodriguez Macias"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid"
    ]
   },
   {
@@ -4007,13 +4006,13 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Antonio Manuel Guitiérrez García",
+   "canonico": "Albert Oriol Rocafiguera",
    "variantes": [
-    "Antonio Manuel Guitiérrez García",
-    "Antonio Manuel Gutiérrez García"
+    "Albert Oriol Rocafiguera",
+    "Alberto Oriol Rocafiguera"
    ],
    "hospitales": [
-    "university-hospital-son-espases-palma"
+    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona"
    ]
   },
   {
