@@ -82,14 +82,6 @@
    ]
   },
   {
-   "canonico": "Novartis",
-   "tipo": "industria",
-   "origen": "regla",
-   "variantes": [
-    "Novartis Pharma AG"
-   ]
-  },
-  {
    "canonico": "Pfizer",
    "tipo": "industria",
    "origen": "regla",
@@ -136,6 +128,14 @@
    "origen": "auto",
    "variantes": [
     "Institut Gustave Roussy"
+   ]
+  },
+  {
+   "canonico": "Novartis",
+   "tipo": "industria",
+   "origen": "regla",
+   "variantes": [
+    "Novartis Pharma AG"
    ]
   },
   {
@@ -399,14 +399,6 @@
    "origen": "auto",
    "variantes": [
     "Cellcentric Limited"
-   ]
-  },
-  {
-   "canonico": "Innocare",
-   "tipo": "industria",
-   "origen": "auto",
-   "variantes": [
-    "Innocare Pharma Inc."
    ]
   },
   {
@@ -1511,44 +1503,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Alberto Álvarez Larrán",
-   "variantes": [
-    "Alberto Alvarez Larran",
-    "Alberto Álvarez",
-    "Alberto Álvarez Larran",
-    "Alberto Álvarez Larrán"
-   ],
-   "hospitales": [
-    "hospital-clinic-de-barcelona-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Ana Pérez González",
-   "variantes": [
-    "Ana Perez Gonzalez",
-    "Ana Pérez",
-    "Ana Pérez González"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Blanca Xicoy Cirici",
-   "variantes": [
-    "Blanca Xicoy",
-    "Blanca Xicoy Cirici",
-    "blanca Xicoy Cirici"
-   ],
-   "hospitales": [
-    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
-    "institut-catala-d-oncologia-badalona"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "Ramon Lecumberri Villamediana",
    "variantes": [
     "Ramon Lecumberri",
@@ -2162,6 +2116,19 @@
    ],
    "hospitales": [
     "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Blanca Xicoy Cirici",
+   "variantes": [
+    "Blanca Xicoy",
+    "Blanca Xicoy Cirici",
+    "blanca Xicoy Cirici"
+   ],
+   "hospitales": [
+    "hospital-universitari-germans-trias-i-pujol-de-badalona-badalona",
+    "institut-catala-d-oncologia-badalona"
    ]
   },
   {
@@ -2820,17 +2787,6 @@
   },
   {
    "tipo": "fusion",
-   "canonico": "Sergio Ramos Cillan",
-   "variantes": [
-    "Sergio Ramos",
-    "Sergio Ramos Cillan"
-   ],
-   "hospitales": [
-    "hospital-universitario-fundacion-jimenez-diaz-madrid"
-   ]
-  },
-  {
-   "tipo": "fusion",
    "canonico": "Carlos Solano Vercet",
    "variantes": [
     "Carlos Solano",
@@ -2975,6 +2931,18 @@
    "variantes": [
     "Pere Barba",
     "Pere Barba Suñol"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Ana Pérez González",
+   "variantes": [
+    "Ana Perez Gonzalez",
+    "Ana Pérez",
+    "Ana Pérez González"
    ],
    "hospitales": [
     "hospital-universitari-vall-d-hebron-barcelona"
@@ -3191,17 +3159,6 @@
    ],
    "hospitales": [
     "hospital-universitario-de-salamanca-salamanca"
-   ]
-  },
-  {
-   "tipo": "fusion",
-   "canonico": "Gloria Inés Lacoboni Garcia Calvo",
-   "variantes": [
-    "Gloria Inés Lacoboni Garcia Calvo",
-    "Gloria LACOBONI"
-   ],
-   "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -3478,6 +3435,19 @@
   },
   {
    "tipo": "fusion",
+   "canonico": "Alberto Álvarez Larrán",
+   "variantes": [
+    "Alberto Alvarez Larran",
+    "Alberto Álvarez",
+    "Alberto Álvarez Larran",
+    "Alberto Álvarez Larrán"
+   ],
+   "hospitales": [
+    "hospital-clinic-de-barcelona-barcelona"
+   ]
+  },
+  {
+   "tipo": "fusion",
    "canonico": "Cecilia del Carmen Carpio Segura",
    "variantes": [
     "Cecilia Carpio",
@@ -3508,6 +3478,17 @@
    ],
    "hospitales": [
     "institut-catala-d-oncologia-badalona"
+   ]
+  },
+  {
+   "tipo": "fusion",
+   "canonico": "Gloria Inés Lacoboni Garcia Calvo",
+   "variantes": [
+    "Gloria Inés Lacoboni Garcia Calvo",
+    "Gloria LACOBONI"
+   ],
+   "hospitales": [
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -3742,6 +3723,17 @@
   },
   {
    "tipo": "duplicado",
+   "canonico": "Jose M Moraleda",
+   "variantes": [
+    "Jose M Moraleda",
+    "Jose Maria Moraleda"
+   ],
+   "hospitales": [
+    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+   ]
+  },
+  {
+   "tipo": "duplicado",
    "canonico": "Jose L. Fuster",
    "variantes": [
     "Jose L. Fuster",
@@ -3753,13 +3745,13 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Jose M Moraleda",
+   "canonico": "Pau Abrisqueta Costa",
    "variantes": [
-    "Jose M Moraleda",
-    "Jose Maria Moraleda"
+    "Pau Abrisqueta Costa",
+    "Paul Abrisqueta Costa"
    ],
    "hospitales": [
-    "hospital-clinico-universitario-virgen-de-la-arrixaca-murcia"
+    "hospital-universitari-vall-d-hebron-barcelona"
    ]
   },
   {
@@ -3797,13 +3789,13 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Pau Abrisqueta Costa",
+   "canonico": "Cristina Encimas Rodriguez",
    "variantes": [
-    "Pau Abrisqueta Costa",
-    "Paul Abrisqueta Costa"
+    "Cristina Encimas Rodriguez",
+    "Cristina Encinas Rodríguez"
    ],
    "hospitales": [
-    "hospital-universitari-vall-d-hebron-barcelona"
+    "hospital-general-universitario-gregorio-maranon-madrid"
    ]
   },
   {
@@ -3812,17 +3804,6 @@
    "variantes": [
     "Gabriela Rodríguez Macías",
     "Gabriella Rodriguez Macias"
-   ],
-   "hospitales": [
-    "hospital-general-universitario-gregorio-maranon-madrid"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Cristina Encimas Rodriguez",
-   "variantes": [
-    "Cristina Encimas Rodriguez",
-    "Cristina Encinas Rodríguez"
    ],
    "hospitales": [
     "hospital-general-universitario-gregorio-maranon-madrid"
@@ -3863,10 +3844,10 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Ramon Lacumberri Villamediana",
+   "canonico": "Jesús Fernando Sanmiguel Izquierdo",
    "variantes": [
-    "Ramon Lacumberri Villamediana",
-    "Ramon Lecumberri Villamediana"
+    "Jesús Fernando Sanmiguel Izquierdo",
+    "Jesús San Miguel Izquierdo"
    ],
    "hospitales": [
     "clinica-universidad-de-navarra-pamplona-iruna"
@@ -3874,10 +3855,10 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Jesús Fernando Sanmiguel Izquierdo",
+   "canonico": "Ramon Lacumberri Villamediana",
    "variantes": [
-    "Jesús Fernando Sanmiguel Izquierdo",
-    "Jesús San Miguel Izquierdo"
+    "Ramon Lacumberri Villamediana",
+    "Ramon Lecumberri Villamediana"
    ],
    "hospitales": [
     "clinica-universidad-de-navarra-pamplona-iruna"
@@ -3896,10 +3877,10 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Juan Miguel Bergua Burgués",
+   "canonico": "Ignacio Casa Avilés",
    "variantes": [
-    "Juan Miguel Bergua Burgués",
-    "Juan Migule Bergua"
+    "Ignacio Casa Avilés",
+    "Ignacio Casas Avilés"
    ],
    "hospitales": [
     "hospital-san-pedro-de-alcantara-caceres"
@@ -3907,10 +3888,10 @@
   },
   {
    "tipo": "duplicado",
-   "canonico": "Ignacio Casa Avilés",
+   "canonico": "Juan Miguel Bergua Burgués",
    "variantes": [
-    "Ignacio Casa Avilés",
-    "Ignacio Casas Avilés"
+    "Juan Miguel Bergua Burgués",
+    "Juan Migule Bergua"
    ],
    "hospitales": [
     "hospital-san-pedro-de-alcantara-caceres"
@@ -3925,17 +3906,6 @@
    ],
    "hospitales": [
     "hospital-universitario-la-paz-madrid"
-   ]
-  },
-  {
-   "tipo": "duplicado",
-   "canonico": "Monserrat Arnan Sangerman",
-   "variantes": [
-    "Monserrat Arnan Sangerman",
-    "Montserrat Arnán Sangermán"
-   ],
-   "hospitales": [
-    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
    ]
   },
   {
@@ -3969,6 +3939,17 @@
    ],
    "hospitales": [
     "hospital-universitari-mutua-terrassa-terrassa"
+   ]
+  },
+  {
+   "tipo": "duplicado",
+   "canonico": "Monserrat Arnan Sangerman",
+   "variantes": [
+    "Monserrat Arnan Sangerman",
+    "Montserrat Arnán Sangermán"
+   ],
+   "hospitales": [
+    "institut-catala-d-oncologia-l-hospitalet-de-llobregat-l-hospitalet-de-"
    ]
   },
   {

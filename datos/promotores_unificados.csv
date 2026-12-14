@@ -4,13 +4,13 @@ Roche / Genentech;industria;22;Chugai Pharmaceutical Co. Ltd. | F. Hoffmann-La R
 Bristol-Myers Squibb (incl. Celgene);industria;21;Bristol-Myers Squibb Services Unlimited Company | Celgene Corp.
 AbbVie;industria;17;AbbVie Deutschland GmbH & Co. KG | Abbvie Deutschland GmbH & Co. KG
 Regeneron;industria;15;Regeneron Pharmaceuticals Inc.
-Novartis;industria;13;Novartis Pharma AG
+Novartis;industria;14;Novartis Pharma AG
 BeOne (BeiGene);industria;13;BeOne Medicines AG | BeOne Medicines I GmbH
 AstraZeneca;industria;12;AstraZeneca AB | Astrazeneca AB | Astrazeneca Farmaceutica Spain S.A.
 Merck Sharp & Dohme (MSD);industria;12;Merck Sharp & Dohme LLC
 Sanofi;industria;11;Sanofi-Aventis Recherche & Developpement
-Pfizer;industria;9;Pfizer Inc.
 PETHEMA;cooperativo;9;Fundacion PETHEMA | Fundacion Pethema | Pethema Fundacion
+Pfizer;industria;8;Pfizer Inc.
 Incyte;industria;7;Incyte Corp.
 GlaxoSmithKline;industria;7;Glaxosmithkline Research & Development Limited
 Takeda;industria;6;Takeda Development Center Americas Inc.
@@ -64,7 +64,6 @@ Nuvig;industria;1;Nuvig Therapeutics Inc.
 Klinikum der Universitaet Muenchen AoR;academico;1;Klinikum der Universitaet Muenchen AöR
 C4;industria;1;C4 Therapeutics Inc.
 Cellcentric;industria;1;Cellcentric Limited
-Innocare;industria;1;Innocare Pharma Inc.
 Terns;industria;1;Terns Inc.
 Apellis;industria;1;Apellis Pharmaceuticals Inc.
 Iksuda;industria;1;Iksuda Therapeutics Limited
